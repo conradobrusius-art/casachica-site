@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://casachicafestas.com.br/sitemap.xml
