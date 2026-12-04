@@ -87,7 +87,7 @@
     {"@type": "Question", "name": "As mesas dos convidados têm toalha?",
      "acceptedAnswer": {"@type": "Answer", "text": "Sim. As mesas ficam arrumadas com toalha, arranjo e plaquinha de número."}},
     {"@type": "Question", "name": "O que é servido no buffet?",
-     "acceptedAnswer": {"@type": "Answer", "text": "O buffet é próprio, com finger foods, saladas, docinhos, sobremesas e cantinho do café. O cardápio completo é enviado pelo WhatsApp."}},
+     "acceptedAnswer": {"@type": "Answer", "text": "O buffet é próprio, com finger foods, saladas, docinhos, sobremesas e cantinho do café e chá. O cardápio completo é enviado pelo WhatsApp."}},
     {"@type": "Question", "name": "Posso levar o bolo e os doces?",
      "acceptedAnswer": {"@type": "Answer", "text": "Sim. O bolo e os doces personalizados podem ser levados pela família."}},
     {"@type": "Question", "name": "Vocês atendem crianças com necessidades específicas?",
@@ -149,6 +149,7 @@
   .btn-amarelo:hover{background:#ffd75e}
   .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
   .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .ligar-aviso{flex-basis:100%;margin:.4rem 0 0;font-size:.95rem;color:#fff;background:rgba(255,255,255,.12);border-radius:14px;padding:.6rem .9rem}
   .nav-cta{padding:.65rem 1.2rem}
   .burger{display:none;background:none;border:0;padding:.4rem;cursor:pointer}
   .burger span{display:block;width:26px;height:3px;border-radius:3px;background:var(--roxo);margin:5px 0}
@@ -686,12 +687,12 @@
             <figure class="prato"><img src="/img/buffet-docinhos-640.webp" alt="Docinhos variados servidos pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Docinhos variados</figcaption></figure>
             <figure class="prato"><img src="/img/buffet-chocolate-640.webp" alt="Sobremesas servidos pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Sobremesas</figcaption></figure>
             <figure class="prato"><img src="/img/buffet-colher-640.webp" alt="Petiscos caprichados servidos pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Petiscos caprichados</figcaption></figure>
-            <figure class="prato"><img src="/img/buffet-cafe-640.webp" alt="Cantinho do café servidos pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Cantinho do café</figcaption></figure>
+            <figure class="prato"><img src="/img/buffet-cafe-640.webp" alt="Cantinho do café e chá servido pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Cantinho do café e chá</figcaption></figure>
         </div>
         <ul class="buffet-lista">
           <li><span class="gi" aria-hidden="true"></span>Buffet próprio, sem precisar contratar fora</li>
           <li><span class="gi" aria-hidden="true"></span>Mesas com toalha e arranjo</li>
-          <li><span class="gi" aria-hidden="true"></span>Cantinho do café para os adultos</li>
+          <li><span class="gi" aria-hidden="true"></span>Cantinho do café e chá para os adultos</li>
           <li><span class="gi" aria-hidden="true"></span>Você pode trazer o bolo e os doces</li>
         </ul>
         <div class="buffet-acoes">
@@ -892,7 +893,7 @@
         </details>
         <details>
           <summary>O que é servido no buffet?</summary>
-          <p>O buffet é nosso e inclui finger foods, saladas, docinhos, sobremesas e cantinho do café. Peça o cardápio completo pelo WhatsApp e montamos as opções com você.</p>
+          <p>O buffet é nosso e inclui finger foods, saladas, docinhos, sobremesas e cantinho do café e chá. Peça o cardápio completo pelo WhatsApp e montamos as opções com você.</p>
         </details>
         <details>
           <summary>Posso levar o bolo e os doces?</summary>
@@ -929,7 +930,8 @@
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.9-5.2c-.4-.7-.7-1.5-.7-2.2 0-.7.4-1.3.7-1.6.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.5.9 1.1 1.6 1.9 2.1.3.2.5.2.7 0l.6-.7c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.3.1.2.1.7-.1 1.1Z"/></svg>
             Chamar no WhatsApp
           </a>
-          <a class="btn btn-ghost" href="tel:+5551993593304">Ligar agora</a>
+          <a class="btn btn-ghost js-ligar" href="tel:+5551993593304" aria-label="Ligar para a Casa Chica: (51) 99359-3304"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>Ligar: (51) 99359-3304</a>
+          <p class="ligar-aviso" id="ligar-aviso" role="status" hidden></p>
         </div>
         <ul class="info">
           <li>
@@ -938,7 +940,7 @@
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
-            <div><b>Telefone e WhatsApp</b><a href="tel:+5551993593304">(51) 99359-3304</a></div>
+            <div><b>Telefone e WhatsApp</b><a class="js-ligar" href="tel:+5551993593304">(51) 99359-3304</a></div>
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
@@ -1047,6 +1049,19 @@
     })();
     var ano=document.getElementById('ano'); if(ano){ano.textContent=new Date().getFullYear();}
   })();
+    /* Ligar: no celular abre o discador; no computador mostra e copia o numero */
+    (function(){
+      var podeDiscar=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||!window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+      if(podeDiscar)return;
+      var aviso=document.getElementById('ligar-aviso');
+      document.querySelectorAll('.js-ligar').forEach(function(a){a.addEventListener('click',function(e){
+        e.preventDefault();
+        var num='(51) 99359-3304';
+        var msg='Ligue para '+num+' pelo seu celular. ';
+        if(navigator.clipboard){navigator.clipboard.writeText(num).then(function(){aviso.textContent=msg+'O número foi copiado.'}).catch(function(){})}
+        if(aviso){aviso.textContent=msg;aviso.hidden=false}
+      })});
+    })();
 </script>
 </body>
 </html>
