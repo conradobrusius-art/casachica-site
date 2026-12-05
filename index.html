@@ -7,7 +7,7 @@
 <meta name="description" content="Casa Chica Festas: casa de festas infantil em Novo Hamburgo/RS, no bairro Pátria Nova. Mais de 290 m², buffet próprio, recreação e até 100 convidados para aniversários, chá de bebê, chá revelação e eventos. Peça seu orçamento pelo WhatsApp.">
 <link rel="canonical" href="https://casachicafestas.com.br/">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#946CAD">
+<meta name="theme-color" content="#FFF0DA">
 <meta name="geo.region" content="BR-RS">
 <meta name="geo.placename" content="Novo Hamburgo">
 <meta name="geo.position" content="-29.6951042;-51.1334273">
@@ -24,7 +24,6 @@
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" as="image" href="/img/vista-aerea-600.webp" imagesrcset="/img/vista-aerea-600.webp 600w, /img/vista-aerea.webp 1100w" imagesizes="(max-width: 960px) 92vw, 520px">
 
 <script type="application/ld+json">
 {
@@ -100,732 +99,854 @@
 }
 </script>
 
-<link rel="preload" href="/fonts/fredoka-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="video/teaser-10s.webp">
 <style>
-  @font-face{font-family:'Fredoka';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/fredoka-latin-500-normal.woff2) format('woff2')}
-  @font-face{font-family:'Fredoka';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/fredoka-latin-600-normal.woff2) format('woff2')}
-  @font-face{font-family:'Fredoka';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/fredoka-latin-700-normal.woff2) format('woff2')}
-  @font-face{font-family:'Nunito';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/nunito-latin-400-normal.woff2) format('woff2')}
-  @font-face{font-family:'Nunito';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/nunito-latin-600-normal.woff2) format('woff2')}
-  @font-face{font-family:'Nunito';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/nunito-latin-700-normal.woff2) format('woff2')}
-  @font-face{font-family:'Nunito';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/nunito-latin-800-normal.woff2) format('woff2')}
-  
-  :root{
-    --roxo:#7E56A0;--roxo-marca:#946CAD;--roxo-escuro:#3F2560;--lilas:#A06ACC;
-    --laranja:#F37435;--laranja-escuro:#B9501B;--amarelo:#FEC22C;
-    --creme:#FFF7EC;--creme-2:#FBEBD6;--tinta:#2B1B3D;--teal:#2FB8C6;--verde:#25D366;
-    --sombra:0 18px 40px -18px rgba(62,31,114,.38);--raio:26px;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;font-family:'Nunito',system-ui,-apple-system,sans-serif;color:var(--tinta);background:var(--creme);line-height:1.65;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:'Fredoka',system-ui,sans-serif;line-height:1.08;margin:0;font-weight:800;letter-spacing:-.01em}
-  p{margin:0 0 1em}
-  a{color:inherit}
-  img{max-width:100%;display:block;height:auto}
-  a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px;border-radius:8px}
-  .wrap{width:min(1160px,92vw);margin-inline:auto}
-  .pular{position:absolute;left:-999px;top:0;background:#fff;padding:.6rem 1rem;z-index:100}
-  .pular:focus{left:1rem}
-  .eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-family:'Fredoka',sans-serif;font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--laranja-escuro)}
-  .eyebrow::before{content:"";width:26px;height:3px;border-radius:3px;background:var(--laranja)}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/barlow-condensed-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/nunito-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/nunito-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/nunito-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/nunito-latin-800-normal.woff2) format('woff2')}
 
-  /* NAV */
-  header.nav{position:sticky;top:0;z-index:60;background:rgba(255,247,236,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(126,86,160,.12)}
-  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 0}
-  .brand{display:flex;align-items:center;text-decoration:none}
-  .brand img{width:178px}
-  nav.links{display:flex;align-items:center;gap:1.4rem}
-  nav.links a{text-decoration:none;font-weight:700;font-size:.95rem;color:var(--roxo-escuro);padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
-  nav.links a:hover,nav.links a.ativo{border-color:var(--laranja)}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.02rem;padding:.85rem 1.5rem;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s;white-space:nowrap}
-  .btn:hover{transform:translateY(-2px)}
-  .btn svg{width:20px;height:20px;flex:0 0 20px}
-  .btn-wpp{background:var(--verde);color:#fff;box-shadow:0 10px 22px -10px rgba(37,211,102,.9)}
-  .btn-wpp:hover{background:#1eb957}
-  .btn-laranja{background:var(--laranja);color:#fff;box-shadow:0 10px 22px -10px rgba(243,116,53,.9)}
-  .btn-laranja:hover{background:var(--laranja-escuro)}
-  .btn-amarelo{background:var(--amarelo);color:var(--roxo-escuro)}
-  .btn-amarelo:hover{background:#ffd75e}
-  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
-  .btn-ghost:hover{background:rgba(255,255,255,.1)}
-  .ligar-aviso{flex-basis:100%;margin:.4rem 0 0;font-size:.95rem;color:#fff;background:rgba(255,255,255,.12);border-radius:14px;padding:.6rem .9rem}
-  .nav-cta{padding:.65rem 1.2rem}
-  .burger{display:none;background:none;border:0;padding:.4rem;cursor:pointer}
-  .burger span{display:block;width:26px;height:3px;border-radius:3px;background:var(--roxo);margin:5px 0}
+:root{
+  /* paleta do brandbook */
+  --lilas:#9166AB;--lilas-vivo:#A06ACC;--roxo:#7A4F98;--roxo-t:#5E3A7A;--violeta:#854FFF;
+  --sol:#FFCF01;--laranja:#F36F21;--fogo:#FF4C00;--laranja-t:#B4470F;
+  --creme:#FFF0DA;--creme-2:#FFF7EC;--grafite:#373435;--terra:#74412F;--noite:#2E1F42;--lavanda:#EFE6F6;
+  --rosa:#DB337C;--verde-f:#83C44C;--azul:#28ADD6;--wpp:#25D366;
+  --ease:cubic-bezier(.22,1,.36,1);--ease-io:cubic-bezier(.76,0,.24,1);--pop:cubic-bezier(.34,1.56,.64,1);
+  --d1:'Barlow Condensed','Arial Narrow',Arial,sans-serif;
+  --t1:'Nunito',system-ui,-apple-system,sans-serif;
+  --pad:clamp(20px,5vw,72px);--raio:28px;
+  --sombra:0 1px 0 rgba(55,52,53,.05),0 30px 60px -30px rgba(70,40,110,.42);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--t1);font-size:clamp(16px,1.05vw + 8px,18px);line-height:1.6;color:var(--grafite);background:var(--creme);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{max-width:100%;display:block;height:auto}
+a{color:inherit}
+p{margin:0 0 1em}
+h1,h2,h3,h4{font-family:var(--d1);font-weight:600;line-height:.92;margin:0;letter-spacing:.005em}
+button{font:inherit;color:inherit}
+::selection{background:var(--sol);color:var(--noite)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--violeta);outline-offset:3px;border-radius:10px}
+.wrap{width:100%;max-width:1320px;margin-inline:auto;padding-inline:var(--pad)}
+.pular{position:absolute;left:-999px;top:0;background:#fff;padding:.6rem 1rem;z-index:200}
+.pular:focus{left:1rem}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-  section{padding:clamp(3.2rem,6vw,5.2rem) 0;scroll-margin-top:72px}
-  .sec-head{max-width:46rem;margin-bottom:clamp(1.8rem,3vw,2.8rem)}
-  .sec-head h2{font-size:clamp(1.9rem,3.6vw,2.9rem);color:var(--roxo-escuro);margin:.5rem 0 .7rem;text-wrap:balance}
-  .sec-head p{color:#5C4A6E;font-size:1.05rem;margin:0}
-  .sec-cta{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.8rem 1.2rem;align-items:center}
-  .sec-cta small{color:#6B5A7D;font-weight:600;font-size:.95rem}
+/* ===== tipografia ===== */
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-family:var(--d1);font-weight:600;font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:var(--roxo);margin-bottom:18px}
+.eyebrow i{font-style:normal;display:inline-grid;place-items:center;min-width:34px;height:34px;padding:0 6px;border-radius:99px;background:var(--sol);color:var(--grafite);letter-spacing:0;font-size:14px}
+.h2{font-size:clamp(44px,6.6vw,104px);text-transform:uppercase;margin:0 0 22px;text-wrap:balance}
+.h2 em{font-style:normal;color:var(--laranja)}
+.lead{font-size:clamp(18px,1.4vw + 8px,23px);line-height:1.5;max-width:40rem}
+.ln{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.ln>span{display:block;transform:translateY(108%);transition:transform 1.15s var(--ease);transition-delay:var(--d,0s)}
+.in .ln>span,.ln.in>span{transform:none}
 
-  /* HERO */
-  .hero{position:relative;overflow:hidden;background:var(--roxo);color:#fff;padding:clamp(2.8rem,6vw,4.6rem) 0 clamp(4.4rem,8vw,6rem)}
-  .hero::after{content:"";position:absolute;inset:auto 0 -1px 0;height:64px;background:var(--creme);clip-path:polygon(0 100%,0 55%,8% 62%,18% 40%,28% 58%,38% 34%,48% 56%,58% 30%,68% 54%,78% 36%,88% 58%,100% 42%,100% 100%)}
-  .confetti{position:absolute;inset:0;pointer-events:none;opacity:.6}
-  .confetti i{position:absolute;display:block;border-radius:2px}
-  .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
-  .hero .eyebrow{color:var(--amarelo)}
-  .hero .eyebrow::before{background:var(--amarelo)}
-  .hero h1{font-size:clamp(2.3rem,5vw,3.9rem);margin:.6rem 0 1rem;text-wrap:balance}
-  .hero h1 em{font-style:normal;color:var(--amarelo)}
-  .hero .lead{font-size:clamp(1.03rem,1.5vw,1.17rem);color:#F1E6FF;max-width:34rem;margin-bottom:1.8rem}
-  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
-  .hero-foto{position:relative}
-  .hero-foto .moldura{border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -25px rgba(0,0,0,.55);border:6px solid #fff;transform:rotate(1.5deg);aspect-ratio:1/1;background:#e9e0f5}
-  .hero-foto .moldura img{width:100%;height:100%;object-fit:cover}
-  .hero-foto .selo{position:absolute;right:-2%;top:-6%;background:var(--amarelo);color:var(--roxo-escuro);font-family:'Fredoka',sans-serif;font-weight:800;font-size:1rem;line-height:1.05;text-align:center;width:104px;height:104px;border-radius:50%;display:grid;place-items:center;box-shadow:var(--sombra);transform:rotate(8deg)}
-  .hero-foto .selo b{display:block;font-size:1.6rem}
+/* ===== reveal ===== */
+[data-rv]{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1.1s var(--ease);transition-delay:var(--d,0s)}
+[data-rv="l"]{transform:translateX(-50px)}[data-rv="r"]{transform:translateX(50px)}[data-rv="z"]{transform:scale(.9)}
+[data-rv].in{opacity:1;transform:none}
+.img-rv{clip-path:inset(12% 12% 12% 12% round 40px);transition:clip-path 1.4s var(--ease-io);transition-delay:var(--d,0s)}
+.img-rv img,.img-rv video{transform:scale(1.25);transition:transform 1.8s var(--ease);transition-delay:var(--d,0s)}
+.img-rv.in{clip-path:inset(0 0 0 0 round var(--r,28px))}
+.img-rv.in img,.img-rv.in video{transform:none}
 
-  /* NÚMEROS */
-  .stats{background:var(--creme);padding:0 0 clamp(2.4rem,5vw,3.8rem)}
-  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:#fff;border-radius:var(--raio);padding:clamp(1.4rem,3vw,2.1rem);box-shadow:var(--sombra);margin-top:-2.2rem;position:relative;z-index:5;border:1px solid rgba(126,86,160,.08)}
-  .stat{text-align:center;padding:.4rem .5rem;border-right:1px dashed rgba(126,86,160,.18)}
-  .stat:last-child{border-right:0}
-  .stat b{display:block;font-family:'Fredoka',sans-serif;font-size:clamp(1.5rem,3vw,2.2rem);color:var(--roxo);line-height:1.1}
-  .stat span{font-size:.85rem;font-weight:700;color:#6B5A7D}
+/* ===== botões ===== */
+.btn{--bg:var(--roxo);--fg:#fff;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--d1);font-weight:600;font-size:18px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;padding:17px 30px;border-radius:99px;background:var(--bg);color:var(--fg);overflow:hidden;isolation:isolate;transition:transform .5s var(--pop),box-shadow .4s var(--ease);white-space:nowrap;will-change:transform}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--hov,rgba(255,255,255,.18));border-radius:inherit;transform:translateY(101%);transition:transform .55s var(--ease)}
+.btn:hover::before{transform:none}
+.btn:hover{box-shadow:0 18px 30px -14px rgba(46,31,66,.55)}
+.btn:active{transform:scale(.97)!important}
+.btn svg{width:21px;height:21px;flex:0 0 21px;fill:currentColor}
+.btn .seta{display:inline-block;transition:transform .5s var(--ease)}
+.btn:hover .seta{transform:translateX(5px)}
+.btn-wpp{--bg:var(--wpp);--fg:#0B3B1E;--hov:#1FB55A}
+.btn-sol{--bg:var(--sol);--fg:var(--noite);--hov:#FFE160}
+.btn-fogo{--bg:var(--laranja);--fg:#fff;--hov:var(--fogo)}
+.btn-roxo{--bg:var(--roxo);--fg:#fff;--hov:var(--roxo-t)}
+.btn-noite{--bg:var(--noite);--fg:var(--creme);--hov:#46325f}
+.btn-ghost{--bg:transparent;--fg:currentColor;box-shadow:inset 0 0 0 2px currentColor}
+.btn-ghost:hover{box-shadow:inset 0 0 0 2px currentColor}
+.btn-sm{padding:12px 20px;font-size:16px}
 
-  /* A CHICA */
-  .chica-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
-  .chica-arte{position:relative;display:grid;place-items:center;background:var(--roxo);border-radius:var(--raio);padding:1.6rem 1rem 0;overflow:hidden;min-height:360px}
-  .chica-arte img{width:auto;height:min(420px,60vh);max-height:420px;margin-top:1.6rem}
-  .chica-arte p{position:absolute;top:1rem;left:1rem;right:1rem;margin:0;color:#fff;font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.05rem;text-align:center}
-  .chica h2{font-size:clamp(1.9rem,3.6vw,2.9rem);color:var(--roxo-escuro);margin:.5rem 0 1rem}
-  .chica p.txt{color:#4E3D60;font-size:1.05rem}
-  .quote{margin:1.4rem 0 0;padding:1.1rem 1.3rem;border-left:5px solid var(--amarelo);background:#fff;border-radius:0 16px 16px 0;font-style:italic;color:var(--roxo-escuro);font-weight:700}
+/* ===== intro ===== */
+.intro{position:fixed;inset:0;z-index:300;background:var(--sol);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;pointer-events:none;clip-path:circle(150% at 50% 50%);transition:clip-path 1.1s var(--ease-io)}
+.intro.out{clip-path:circle(0% at 50% 50%)}
+.intro .ishapes{position:relative;width:min(56vw,300px);aspect-ratio:1}
+.intro .s{position:absolute;transform:scale(0);animation:pop .6s var(--pop) forwards}
+.intro img{width:min(60vw,280px);opacity:0;animation:fadeUp .7s var(--ease) .55s forwards}
+@keyframes pop{to{transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+html.no-intro .intro{display:none}
 
-  /* EVENTOS */
-  .eventos{background:#fff}
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
-  .card{background:var(--creme);border-radius:22px;padding:1.6rem 1.4rem;border:1px solid rgba(126,86,160,.1);transition:transform .2s ease,box-shadow .2s ease;text-decoration:none;display:flex;flex-direction:column}
-  .card:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
-  .card .ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--amarelo);margin-bottom:1rem}
-  .card:nth-child(2n) .ico{background:#CDEFF2}
-  .card:nth-child(3n) .ico{background:#FBD3B4}
-  .card .ico svg{width:26px;height:26px;stroke:var(--roxo-escuro);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-  .card h3{font-size:1.24rem;color:var(--roxo-escuro);margin-bottom:.35rem}
-  .card p{font-size:.95rem;color:#5C4A6E;margin:0 0 .9rem;flex:1}
-  .card .mais{font-family:'Fredoka',sans-serif;font-weight:700;font-size:.95rem;color:var(--laranja-escuro)}
+/* ===== progresso + nav ===== */
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--violeta),var(--lilas-vivo),var(--sol),var(--fogo));z-index:120}
+header.nav{position:fixed;inset:0 0 auto 0;z-index:100;transition:transform .6s var(--ease),background .4s,box-shadow .4s}
+header.nav.solid{background:rgba(255,240,218,.78);backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);box-shadow:0 1px 0 rgba(46,31,66,.07)}
+header.nav.hide{transform:translateY(-105%)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-block:14px}
+.brand img{width:clamp(150px,13vw,190px);height:auto;transition:opacity .4s}
+body.menu-on .brand img{opacity:0}
+body.menu-on header.nav{background:transparent;box-shadow:none;backdrop-filter:none}
+nav.links{display:flex;gap:2px}
+nav.links a{position:relative;text-decoration:none;font-family:var(--d1);font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase;padding:9px 13px;border-radius:99px;color:var(--noite);transition:background .35s,color .35s}
+nav.links a:hover,nav.links a.ativo{background:var(--roxo);color:#fff}
+.nav-cta{padding:12px 20px;font-size:15px}
+.burger{display:none;position:relative;width:50px;height:50px;border-radius:50%;border:0;background:var(--noite);cursor:pointer;z-index:2}
+.burger span{position:absolute;left:15px;right:15px;height:2px;background:var(--creme);border-radius:2px;transition:transform .5s var(--ease),opacity .3s}
+.burger span:nth-child(1){top:19px}.burger span:nth-child(2){top:24px}.burger span:nth-child(3){top:29px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.mmenu{position:fixed;inset:0;z-index:99;background:var(--roxo);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:100px var(--pad) 40px;clip-path:circle(0 at calc(100% - 45px) 40px);transition:clip-path .9s var(--ease-io);visibility:hidden}
+.mmenu.open{clip-path:circle(160% at calc(100% - 45px) 40px);visibility:visible}
+.mmenu a{display:block;overflow:hidden;text-decoration:none;font-family:var(--d1);font-weight:600;text-transform:uppercase;font-size:clamp(40px,11vw,64px);line-height:1.05}
+.mmenu a span{display:block;transform:translateY(105%);transition:transform .8s var(--ease) calc(.25s + var(--i)*.05s)}
+.mmenu.open a span{transform:none}
+.mmenu a:hover{color:var(--sol)}
+.mmenu a.btn{margin-top:28px;align-self:flex-start;display:inline-flex;font-size:16px;line-height:1.2;white-space:normal;text-align:left}
+.mmenu .mm-info{margin-top:28px;font-size:15px;opacity:.85}
+@media(max-width:1100px){nav.links{display:none}.burger{display:block}}
+@media(max-width:560px){.nav-cta{display:none}}
 
-  /* ESPAÇO */
-  .espaco{background:var(--roxo-escuro);color:#fff}
-  .espaco .sec-head h2{color:#fff}
-  .espaco .sec-head p,.espaco .sec-cta small{color:#DCCBF2}
-  .espaco .eyebrow{color:var(--amarelo)}
-  .espaco .eyebrow::before{background:var(--amarelo)}
-  .galeria{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:240px;grid-auto-flow:dense;gap:1rem}
-  .galeria .largo{grid-column:span 2}
-  .galeria .alto{grid-row:span 2}
-  .galeria figure{margin:0;position:relative;border-radius:22px;overflow:hidden;background:#2A1240}
-  .galeria img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-  .galeria figure:hover img{transform:scale(1.04)}
-  .galeria figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.8rem 1rem .85rem;background:linear-gradient(to top,rgba(20,8,32,.85),transparent);font-weight:700;font-size:.92rem;color:#fff}
-  .lista{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem 1.6rem;margin-top:2rem;padding:0;list-style:none}
-  .lista li{display:flex;gap:.6rem;align-items:flex-start;font-size:.98rem;color:#EEE3FA}
-  .lista svg{flex:0 0 20px;width:20px;height:20px;stroke:var(--amarelo);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;margin-top:4px}
+/* ===== formas (adesivos) ===== */
+.f{position:absolute;display:block;pointer-events:none}
+.f-c{border-radius:50%}
+.f-arco{border-radius:999px 999px 0 0}
+.f-arco-d{border-radius:0 999px 0 0}
+.f-meia{border-radius:0 0 999px 999px}
+.f-q{border-radius:4px}
+.c-sol{background:var(--sol)}.c-lar{background:var(--laranja)}.c-lil{background:var(--lilas)}.c-vio{background:var(--violeta)}.c-cre{background:var(--creme)}
+.flt{animation:flt 7s ease-in-out infinite;animation-delay:var(--fd,0s)}
+@keyframes flt{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -14px;rotate:4deg}}
 
-  /* INCLUSIVA */
-  .inclusiva{background:var(--creme-2)}
-  .inc-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
-  .inc-box{background:#fff;border-radius:var(--raio);padding:clamp(1.6rem,3vw,2.4rem);box-shadow:var(--sombra)}
-  .inc-box h2{font-size:clamp(1.8rem,3.4vw,2.6rem);color:var(--roxo-escuro);margin:.5rem 0 .8rem}
-  .inc-box p{color:#4E3D60}
-  .idades{display:grid;gap:.9rem}
-  .idade{display:flex;gap:1rem;align-items:center;background:#fff;border-radius:20px;padding:1.1rem 1.2rem;border:1px solid rgba(126,86,160,.1)}
-  .idade b{flex:0 0 56px;height:56px;border-radius:18px;display:grid;place-items:center;font-family:'Fredoka',sans-serif;font-size:1.5rem;color:var(--roxo-escuro);background:var(--amarelo)}
-  .idade:nth-child(2) b{background:#CDEFF2}
-  .idade:nth-child(3) b{background:#FBD3B4}
-  .idade h3{font-size:1.12rem;color:var(--roxo-escuro)}
-  .idade p{margin:.1rem 0 0;font-size:.93rem;color:#5C4A6E}
+/* ===== HERO ===== */
+.hero{position:relative;min-height:100svh;padding:clamp(110px,14vh,150px) 0 clamp(60px,8vh,90px);display:flex;align-items:center;overflow:hidden;background:var(--creme)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(30px,5vw,90px);align-items:center}
+.hero h1{text-transform:uppercase}
+.hero h1 .kick{display:block;font-family:var(--d1);font-size:clamp(17px,1.2vw + 8px,22px);letter-spacing:.2em;font-weight:600;color:var(--roxo);margin-bottom:20px;line-height:1.3}
+.hero h1 .big{display:block;font-size:clamp(54px,7vw,124px);line-height:.88;color:var(--noite)}
+.hero h1 .big em{font-style:normal;color:var(--lilas)}
+.hero h1 .big .y{color:var(--laranja)}
+.hero .lead{margin:28px 0 34px;color:#4b4250}
+.hero-acoes{display:flex;flex-wrap:wrap;gap:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,44px);margin-top:44px;padding-top:26px;border-top:1px solid rgba(46,31,66,.14);font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#5a5060}
+.hero-meta b{display:block;font-family:var(--d1);font-weight:600;font-size:clamp(30px,2.6vw,42px);letter-spacing:0;color:var(--roxo);line-height:1.05}
+.hero-v{position:relative;justify-self:center;width:min(100%,430px)}
+@media(max-width:700px){.hero>.f{display:none}}
+.vframe{position:relative;aspect-ratio:4/5;border-radius:34px;overflow:hidden;background:var(--sol);box-shadow:0 50px 90px -40px rgba(46,31,66,.6);transform:rotate(2deg)}
+.vframe video,.vframe>img{width:100%;height:100%;object-fit:cover}
+.hero-v .f{z-index:2}
+.hero-chica{position:absolute;left:-16%;bottom:-6%;width:30%;z-index:3;filter:drop-shadow(0 18px 20px rgba(46,31,66,.25))}
+.selo{position:absolute;right:-7%;top:-6%;width:clamp(110px,10vw,150px);aspect-ratio:1;z-index:4;display:grid;place-items:center}
+.selo svg{position:absolute;inset:0;animation:gira 18s linear infinite}
+.selo svg text{font-family:var(--d1);font-weight:600;font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;fill:var(--noite)}
+.selo .m{width:56%;aspect-ratio:1;border-radius:50%;background:var(--roxo);color:#fff;display:grid;place-items:center;text-align:center;font-family:var(--d1);font-weight:600;line-height:1;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.selo .m b{display:block;font-size:26px;letter-spacing:0;color:var(--sol)}
+.selo-bg{position:absolute;inset:0;border-radius:50%;background:var(--sol)}
+@keyframes gira{to{rotate:360deg}}
+.vctl{position:absolute;right:14px;bottom:14px;z-index:5;display:flex;gap:8px}
+.vctl button{width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;background:rgba(46,31,66,.72);color:#fff;display:grid;place-items:center;backdrop-filter:blur(6px);transition:transform .4s var(--pop),background .3s}
+.vctl button:hover{transform:scale(1.08);background:var(--noite)}
+.vctl svg{width:18px;height:18px;fill:currentColor}
+.hero-scroll{position:absolute;left:50%;bottom:22px;translate:-50% 0;display:flex;flex-direction:column;align-items:center;gap:8px;font-family:var(--d1);font-weight:600;letter-spacing:.24em;font-size:12px;text-transform:uppercase;color:var(--roxo);text-decoration:none}
+.hero-scroll i{width:2px;height:44px;background:linear-gradient(var(--roxo) 50%,transparent 50%) 0 0/2px 200%;animation:desce 1.8s var(--ease-io) infinite}
+@keyframes desce{to{background-position:0 -88px}}
+@media(max-width:960px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-v{width:min(86%,420px);margin-top:10px}
+  .hero-scroll{display:none}
+}
 
-  /* PASSOS */
-  .passos{background:#fff}
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:s;list-style:none;padding:0;margin:0}
-  .step{position:relative;padding:2.2rem 1.4rem 1.4rem;border-radius:22px;background:var(--creme);border:1px solid rgba(126,86,160,.1)}
-  .step::before{counter-increment:s;content:counter(s);position:absolute;top:-18px;left:1.4rem;width:44px;height:44px;border-radius:14px;background:var(--roxo);color:#fff;display:grid;place-items:center;font-family:'Fredoka',sans-serif;font-weight:800;font-size:1.25rem}
-  .step h3{font-size:1.15rem;color:var(--roxo-escuro);margin-bottom:.4rem}
-  .step p{font-size:.95rem;color:#5C4A6E;margin:0}
+/* ===== marquee ===== */
+.marq{position:relative;z-index:2;background:var(--sol);color:var(--noite);overflow:hidden;padding:20px 0;border-block:2px solid var(--noite)}
+.marq.tilt{transform:rotate(-1.6deg);margin:-26px -10px 0;width:calc(100% + 20px)}
+.marq-t{display:flex;width:max-content;will-change:transform}
+.marq-t span{display:flex;align-items:center;gap:26px;padding-right:26px;font-family:var(--d1);font-weight:600;text-transform:uppercase;font-size:clamp(26px,3vw,44px);line-height:1;white-space:nowrap}
+.marq-t span::after{content:"";width:22px;height:22px;border-radius:50%;background:var(--laranja);flex:0 0 22px}
+.marq-t span:nth-child(3n+2)::after{background:var(--lilas);border-radius:999px 999px 0 0}
+.marq-t span:nth-child(3n)::after{background:var(--fogo);border-radius:4px}
+.marq.dark{background:var(--noite);color:var(--creme);border-color:var(--noite)}
+.marq.dark .marq-t span::after{background:var(--sol)}
 
-  /* FAQ */
-  .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
-  .faq h2{font-size:clamp(1.8rem,3.4vw,2.6rem);color:var(--roxo-escuro);margin:.5rem 0 .8rem}
-  .faq p.intro{color:#5C4A6E}
-  details{background:#fff;border-radius:16px;padding:1rem 1.2rem;margin-bottom:.7rem;border:1px solid rgba(126,86,160,.12)}
-  details[open]{box-shadow:var(--sombra)}
-  summary{cursor:pointer;font-family:'Fredoka',sans-serif;font-weight:700;font-size:1.04rem;color:var(--roxo-escuro);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
-  summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";font-size:1.5rem;color:var(--laranja);line-height:1;transition:transform .2s}
-  details[open] summary::after{transform:rotate(45deg)}
-  details p{margin:.7rem 0 0;font-size:.96rem;color:#5C4A6E}
-  details a{color:var(--laranja-escuro);font-weight:700}
+section{position:relative;padding:clamp(84px,11vw,160px) 0;scroll-margin-top:70px}
+.sec-head{max-width:58rem;margin-bottom:clamp(40px,5vw,70px)}
+.sec-head p{font-size:clamp(17px,.9vw + 10px,21px);max-width:44rem;color:#4b4250}
+.two>div{position:relative}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:center}
+@media(max-width:900px){.two{grid-template-columns:1fr}}
 
-  /* CONTATO */
-  .contato{background:var(--roxo);color:#fff}
-  .contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:stretch}
-  .contato h2{font-size:clamp(2rem,4vw,3rem);margin:.5rem 0 1rem;text-wrap:balance}
-  .contato .eyebrow{color:var(--amarelo)}
-  .contato .eyebrow::before{background:var(--amarelo)}
-  .contato p{color:#F1E6FF}
-  .contato-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.6rem}
-  .info{list-style:none;padding:0;margin:0;display:grid;gap:.2rem}
-  .info li{display:flex;gap:.9rem;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.16)}
-  .info li:last-child{border-bottom:0}
-  .info svg{flex:0 0 22px;width:22px;height:22px;stroke:var(--amarelo);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;margin-top:3px}
-  .info b{display:block;font-family:'Fredoka',sans-serif;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#D9C4F5;font-weight:700}
-  .info span,.info a{font-size:1rem;color:#fff;font-weight:600}
-  .info a{text-decoration:none;border-bottom:1px dashed rgba(255,201,60,.7)}
-  .info a:hover{color:var(--amarelo)}
-  .mosaico{position:relative;display:block;border-radius:var(--raio);overflow:hidden;border:4px solid rgba(255,255,255,.25);text-decoration:none;align-self:center}
-  .mos-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:rgba(255,255,255,.25)}
-  .mos-grid img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .4s ease,filter .4s ease}
-  .mosaico:hover .mos-grid img{filter:brightness(.85)}
-  .mos-tag{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:.5rem;white-space:nowrap;background:#fff;color:var(--roxo-escuro);font-weight:700;font-size:.92rem;padding:.6rem 1rem;border-radius:999px;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)}
-  .mos-tag svg{width:20px;height:20px;stroke:var(--laranja);fill:none;stroke-width:2}
-  @media (max-width:420px){.mos-tag{font-size:.8rem;padding:.5rem .8rem}.mos-tag b{display:none}}
+/* ===== CHICA ===== */
+.chica{background:var(--roxo);color:#fff;overflow:hidden}
+.chica .eyebrow{color:var(--sol)}
+.chica .h2{color:#fff}
+.chica .h2 em{color:var(--sol)}
+.chica p{font-size:clamp(17px,.9vw + 10px,21px);max-width:36rem;color:#F5ECFA}
+.chica-arte{position:relative;height:clamp(460px,60vw,720px);display:flex;justify-content:center;align-items:flex-end}
+.chica-arte img{height:100%;width:auto;position:relative;z-index:2;filter:drop-shadow(0 30px 30px rgba(0,0,0,.25))}
+.chica-arte .balao{position:absolute;z-index:3;top:6%;right:4%;background:#fff;color:var(--noite);font-family:var(--d1);font-weight:600;text-transform:uppercase;font-size:clamp(22px,2.4vw,34px);line-height:1;padding:20px 26px;border-radius:30px 30px 30px 6px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.chica-arte .anel{position:absolute;bottom:0;left:0;right:0;margin-inline:auto;width:min(92%,520px);aspect-ratio:1;border-radius:50%;background:var(--lilas-vivo)}
+.quote{margin:32px 0 0;font-family:var(--d1);font-weight:600;text-transform:uppercase;font-size:clamp(28px,3vw,44px);line-height:1;color:var(--sol);max-width:30rem}
 
-  footer{background:var(--roxo-escuro);color:#CDB9EA;padding:2.2rem 0 1.4rem;font-size:.92rem}
-  .foot{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;align-items:center}
-  .foot-logo{display:inline-block;padding:.3rem 0}
-  .foot-logo img{width:230px}
-  .foot nav{display:flex;gap:1.2rem;flex-wrap:wrap}
-  .foot a{color:#E9DCFA;text-decoration:none;font-weight:600}
-  .foot a:hover{color:var(--amarelo)}
-  .foot-base{margin-top:1.4rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#A994C8}
+/* ===== FESTAS ===== */
+.festas-lista{border-top:2px solid var(--noite)}
+.festa{position:relative;display:grid;grid-template-columns:80px 1fr auto;gap:24px;align-items:center;padding:clamp(22px,2.6vw,34px) clamp(8px,1.5vw,20px);border-bottom:2px solid var(--noite);text-decoration:none;color:var(--noite);overflow:hidden;isolation:isolate}
+.festa::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c,var(--sol));transform:scaleY(0);transform-origin:50% 100%;transition:transform .6s var(--ease)}
+.festa:hover::before,.festa:focus-visible::before{transform:none;transform-origin:50% 0}
+.festa .n{font-family:var(--d1);font-weight:600;font-size:20px;letter-spacing:.1em;color:var(--roxo)}
+.festa h3{font-size:clamp(34px,4.6vw,72px);text-transform:uppercase;transition:transform .6s var(--ease)}
+.festa:hover h3{transform:translateX(14px)}
+.festa p{margin:6px 0 0;font-size:16px;max-width:38rem;color:#4b4250}
+.festa .ir{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--noite);color:#fff;font-size:26px;transition:transform .6s var(--pop),background .4s}
+.festa:hover .ir{transform:rotate(-45deg) scale(1.08);background:var(--wpp)}
+.festa-img{position:fixed;left:0;top:0;width:260px;aspect-ratio:4/5;border-radius:24px;overflow:hidden;pointer-events:none;z-index:50;opacity:0;scale:.6;transition:opacity .35s,scale .5s var(--ease);box-shadow:var(--sombra)}
+.festa-img.on{opacity:1;scale:1}
+.festa-img img{width:100%;height:100%;object-fit:cover}
+@media(max-width:700px){.festa{grid-template-columns:1fr auto;gap:14px}.festa .n{grid-column:1/-1}.festa .ir{width:52px;height:52px}}
 
-  .wpp{position:fixed;right:18px;bottom:18px;z-index:80;width:60px;height:60px;border-radius:50%;background:var(--verde);display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(0,0,0,.45);transition:transform .2s}
-  .wpp:hover{transform:scale(1.07)}
-  .wpp svg{width:32px;height:32px;fill:#fff}
+/* ===== TEASERS (cinema) ===== */
+.cinema{background:var(--noite);color:var(--creme);overflow:hidden}
+.cinema .eyebrow{color:var(--sol)}
+.cinema .h2{color:var(--creme)}
+.cinema .h2 em{color:var(--sol)}
+.cinema .sec-head p{color:#D9CCE6}
+.tz-grid{display:grid;grid-template-columns:1fr 1.18fr 1fr;gap:clamp(16px,2.4vw,34px);align-items:center}
+.tz{margin:0;cursor:pointer}
+.tz .vframe{transform:none;border-radius:28px;background:#1d1330;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.tz:nth-child(1) .vframe{rotate:-2.5deg}.tz:nth-child(3) .vframe{rotate:2.5deg}
+.tz .vframe{transition:rotate .8s var(--ease),scale .8s var(--ease)}
+.tz:hover .vframe{rotate:0deg;scale:1.02}
+.tz .play{position:absolute;inset:auto auto 16px 16px;z-index:3;display:flex;align-items:center;gap:10px;font-family:var(--d1);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:14px;background:rgba(255,240,218,.95);color:var(--noite);padding:10px 16px 10px 10px;border-radius:99px;border:0;cursor:pointer}
+.tz .play i{width:30px;height:30px;border-radius:50%;background:var(--laranja);display:grid;place-items:center}
+.tz .play svg{width:12px;height:12px;fill:#fff;margin-left:2px}
+.tz figcaption{margin-top:18px;font-size:15px;color:#D9CCE6}
+.tz figcaption b{display:block;font-family:var(--d1);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:24px;color:var(--creme)}
+.tz-passos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:clamp(50px,6vw,80px)}
+.tz-passo{border-top:2px solid rgba(255,240,218,.22);padding-top:20px}
+.tz-passo b{font-family:var(--d1);font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--sol);font-size:15px}
+.tz-passo p{margin:8px 0 0;color:#D9CCE6;font-size:16px}
+@media(max-width:900px){
+  .tz-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:76%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--pad)*-1);padding:10px var(--pad) 20px;scrollbar-width:none}
+  .tz-grid::-webkit-scrollbar{display:none}
+  .tz{scroll-snap-align:center}
+  .tz:nth-child(n) .vframe{rotate:0deg}
+  .tz-passos{grid-template-columns:1fr}
+}
+dialog.player{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100svh;margin:0;color:#fff}
+dialog.player::backdrop{background:rgba(20,12,32,.92);backdrop-filter:blur(8px)}
+.player-in{height:100%;display:grid;place-items:center;padding:60px 20px}
+.player video{height:min(82svh,1350px);width:auto;max-width:92vw;aspect-ratio:4/5;object-fit:contain;border-radius:22px;background:#000}
+.player .pfechar,.player .pnav{position:absolute;border:0;cursor:pointer;border-radius:50%;width:54px;height:54px;background:var(--creme);color:var(--noite);font-size:26px;display:grid;place-items:center;transition:transform .4s var(--pop)}
+.player .pfechar{top:18px;right:18px}
+.player .pprev{left:18px;top:50%;translate:0 -50%}.player .pnext{right:18px;top:50%;translate:0 -50%}
+.player .pfechar:hover,.player .pnav:hover{transform:scale(1.1)}
+.player .ptit{position:absolute;left:0;right:0;bottom:18px;text-align:center;font-family:var(--d1);font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+dialog.player[open] .player-in{animation:abre .6s var(--ease)}
+@keyframes abre{from{opacity:0;transform:scale(.94)}}
 
+/* ===== ESPAÇO (galeria horizontal) ===== */
+.espaco{padding-bottom:0;background:var(--creme)}
+.hs{position:relative}
+.hs-sticky{position:relative}
+.hs-track{display:flex;gap:clamp(14px,1.6vw,24px);padding:0 var(--pad) 30px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.hs-track::-webkit-scrollbar{display:none}
+.hs-item{flex:0 0 auto;margin:0;position:relative;scroll-snap-align:start;border-radius:26px;overflow:hidden;height:clamp(340px,62vh,660px);background:var(--lavanda)}
+.hs-item img{height:100%;width:auto;max-width:none;object-fit:cover;transition:transform 1.2s var(--ease)}
+.hs-item:hover img{transform:scale(1.05)}
+.hs-item figcaption{position:absolute;left:14px;bottom:14px;right:14px;display:inline-flex;justify-content:flex-start}
+.hs-item figcaption span{background:var(--creme);color:var(--noite);font-family:var(--d1);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:16px;padding:9px 15px;border-radius:99px}
+.hs-item.w{aspect-ratio:3/2}.hs-item.q{aspect-ratio:1}.hs-item.p{aspect-ratio:4/5}
+.hs-item.w img,.hs-item.q img,.hs-item.p img{width:100%}
+.hs-intro{flex:0 0 auto;width:min(80vw,420px);display:flex;flex-direction:column;justify-content:flex-end;padding-right:20px}
+.hs-intro p{color:#4b4250}
+.hs-count{font-family:var(--d1);font-weight:600;font-size:clamp(90px,10vw,170px);line-height:.8;color:var(--sol);-webkit-text-stroke:2px var(--noite)}
+.hs-bar{height:3px;background:rgba(46,31,66,.12);margin:0 var(--pad);border-radius:3px;overflow:hidden}
+.hs-bar i{display:block;height:100%;width:100%;background:var(--roxo);transform-origin:0 50%;transform:scaleX(0)}
+html.pin .hs-sticky{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+html.pin .hs-track{overflow:visible;scroll-snap-type:none;will-change:transform;padding-bottom:26px}
+.espaco-info{padding-top:clamp(60px,7vw,100px);padding-bottom:clamp(84px,10vw,140px)}
+.lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 30px}
+.lista li{display:flex;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid rgba(46,31,66,.14);font-weight:700;color:var(--noite)}
+.lista li::before{content:"";flex:0 0 14px;height:14px;border-radius:50%;background:var(--laranja)}
+.lista li:nth-child(3n+2)::before{background:var(--lilas);border-radius:99px 99px 0 0}
+.lista li:nth-child(3n)::before{background:var(--sol);border-radius:3px}
+.sec-cta{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.sec-cta small{font-size:16px;color:#5a5060;font-weight:600}
+@media(max-width:900px){.lista{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.lista{grid-template-columns:1fr}}
 
-  /* TEMAS */
-  .temas{background:#fff}
-  .temas-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.9rem}
-  .tema{position:relative;text-align:left;cursor:pointer;font:inherit;border:1px solid rgba(126,86,160,.12);background:var(--creme);border-radius:20px;padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.15rem;min-height:150px;overflow:hidden;transition:transform .2s,box-shadow .2s}
-  .tema:hover,.tema:focus-visible{transform:translateY(-3px);box-shadow:var(--sombra)}
-  .tema-cor{width:42px;height:42px;border-radius:50%;background:var(--c);margin-bottom:.5rem;box-shadow:inset 0 -6px 0 rgba(0,0,0,.12)}
-  .tema b{font-family:'Fredoka',sans-serif;font-size:1.08rem;color:var(--roxo-escuro);line-height:1.15}
-  .tema small{color:#6B5A7D;font-weight:700;font-size:.8rem}
-  .tema-cta{margin-top:auto;padding-top:.5rem;font-weight:800;font-size:.85rem;color:var(--laranja-escuro)}
-  .tema.escolhido{outline:3px solid var(--laranja);outline-offset:2px}
-  .inc-aviso{background:var(--creme-2);border-radius:14px;padding:.9rem 1rem}
-  .inc-aviso a{color:var(--laranja-escuro);font-weight:800}
+/* ===== BUFFET (círculo troca a cor) ===== */
+.buffet{background:var(--creme);overflow:hidden;isolation:isolate}
+.buffet::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:300vmax;height:300vmax;margin:-150vmax 0 0 -150vmax;border-radius:50%;background:var(--sol);transform:scale(var(--s,1))}
+.buffet .eyebrow{color:var(--noite)}
+.buffet .eyebrow i{background:var(--noite);color:var(--sol)}
+.buffet .h2{color:var(--noite)}
+.buffet .h2 em{color:var(--fogo)}
+.buffet .txt{font-size:clamp(17px,.9vw + 10px,20px);color:#3b3540}
+.buffet-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,90px);align-items:center}
+.mesa{position:relative;margin:0}
+.mesa .img-rv{--r:200px 200px 28px 28px;border-radius:200px 200px 28px 28px;overflow:hidden;aspect-ratio:3/4;box-shadow:var(--sombra)}
+.mesa .img-rv img{width:100%;height:100%;object-fit:cover}
+.mesa figcaption{position:absolute;right:-6%;bottom:8%;max-width:280px;background:var(--noite);color:var(--creme);border-radius:24px;padding:20px 22px;font-size:15px;box-shadow:var(--sombra)}
+.mesa figcaption b{display:block;font-family:var(--d1);font-weight:600;text-transform:uppercase;font-size:24px;line-height:1;color:var(--sol);margin-bottom:6px}
+.mesa .tag-mesa{position:absolute;left:-4%;top:12%;background:var(--laranja);color:#fff;font-family:var(--d1);font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:10px 18px;border-radius:99px;rotate:-8deg}
+.pratos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0}
+.prato{margin:0;position:relative;border-radius:20px;overflow:hidden;aspect-ratio:1;background:#fff}
+.prato img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.prato:hover img{transform:scale(1.08)}
+.prato figcaption{position:absolute;inset:auto 0 0 0;padding:28px 12px 10px;background:linear-gradient(transparent,rgba(46,31,66,.85));color:#fff;font-weight:800;font-size:14px;line-height:1.2}
+.buffet-lista{list-style:none;padding:0;margin:0 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}
+.buffet-lista li{display:flex;gap:10px;align-items:flex-start;font-weight:700;color:var(--noite)}
+.buffet-lista li::before{content:"✓";flex:0 0 26px;height:26px;border-radius:50%;background:var(--noite);color:var(--sol);display:grid;place-items:center;font-size:14px;margin-top:1px}
+.buffet-acoes{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:960px){.buffet-grid{grid-template-columns:1fr}.mesa{max-width:440px;margin:0 auto 20px}.mesa figcaption{right:0}}
+@media(max-width:560px){.pratos{grid-template-columns:1fr 1fr}.buffet-lista{grid-template-columns:1fr}.mesa .tag-mesa{left:0}}
 
-  /* AVALIAÇÕES */
-  .avaliacoes{background:#fff}
-  .aval-topo{display:flex;justify-content:space-between;align-items:flex-end;gap:1.2rem;flex-wrap:wrap;margin-bottom:1.8rem}
-  .aval-topo h2{font-size:clamp(1.9rem,3.6vw,2.9rem);color:var(--roxo-escuro);margin:.5rem 0 .4rem}
-  .aval-topo p{color:#5C4A6E;margin:0}
-  .aval-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
-  .aval{margin:0;background:var(--creme);border-radius:22px;padding:1.4rem;border:1px solid rgba(126,86,160,.1);display:flex;flex-direction:column;gap:.7rem}
-  .estrelas{color:#F5A623;letter-spacing:.1em;font-size:1.05rem}
-  .aval blockquote{margin:0;color:var(--tinta);font-weight:600;flex:1}
-  .aval figcaption{color:#6B5A7D;font-size:.88rem;font-weight:700}
+/* ===== DECORAÇÕES ===== */
+.decor{background:var(--lavanda);overflow:hidden}
+.decor-grid{columns:3 300px;column-gap:20px}
+.decor-item{position:relative;break-inside:avoid;margin:0 0 20px;border-radius:24px;overflow:hidden;cursor:zoom-in;background:#fff;box-shadow:var(--sombra)}
+.decor-item img{width:100%;transition:transform 1.1s var(--ease)}
+.decor-item:hover img{transform:scale(1.06)}
+.decor-item figcaption{position:absolute;inset:auto 0 0 0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(46,31,66,.88));color:#fff}
+.decor-item figcaption b{font-family:var(--d1);font-weight:600;text-transform:uppercase;letter-spacing:.04em;font-size:24px;line-height:1}
+.quero{border:0;cursor:pointer;background:var(--sol);color:var(--noite);font-family:var(--d1);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:14px;padding:9px 14px;border-radius:99px;white-space:nowrap;transition:transform .4s var(--pop)}
+.quero:hover{transform:scale(1.06)}
+.decor-nota{font-size:14px;color:#6a5f70;margin-top:6px}
+.decor-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.lb{position:fixed;inset:0;z-index:400;background:rgba(20,12,32,.92);display:grid;place-items:center;padding:60px 20px;opacity:0;visibility:hidden;transition:opacity .45s,visibility .45s}
+.lb.on{opacity:1;visibility:visible}
+.lb img{max-height:80svh;width:auto;border-radius:20px;transform:scale(.94);transition:transform .6s var(--ease)}
+.lb.on img{transform:none}
+.lb p{color:#fff;text-align:center;font-family:var(--d1);font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-top:14px}
+.lb button{position:absolute;top:18px;right:18px;width:54px;height:54px;border-radius:50%;border:0;background:var(--creme);color:var(--noite);font-size:28px;cursor:pointer}
 
-  /* MONTE SUA FESTA */
-  .monte{background:var(--creme)}
-  .monte-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr);gap:clamp(1.2rem,3vw,2.2rem);align-items:start}
-  .monte-form{background:#fff;border-radius:var(--raio);padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--sombra);display:grid;gap:1.1rem}
-  .campo-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
-  .campo{display:grid;gap:.4rem;border:0;margin:0;padding:0;min-width:0}
-  .campo>span,.campo legend{font-weight:800;color:var(--roxo-escuro);font-size:.95rem;padding:0}
-  .campo small{font-weight:600;color:#8A7A9C}
-  .campo input[type=text],.campo input[type=date],.campo select,.campo textarea{font:inherit;font-size:16px;width:100%;min-height:48px;padding:.65rem .85rem;border:1.5px solid rgba(126,86,160,.25);border-radius:12px;background:#fff;color:var(--tinta)}
-  .campo textarea{min-height:90px;resize:vertical}
-  .campo input:focus,.campo select:focus,.campo textarea:focus{outline:3px solid rgba(245,130,43,.35);border-color:var(--laranja)}
-  .campo input[type=range]{width:100%;accent-color:var(--laranja);min-height:36px}
-  .campo output{color:var(--laranja-escuro)}
-  .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.2rem}
-  .chips label{position:relative;cursor:pointer}
-  .chips input{position:absolute;opacity:0;inset:0;cursor:pointer}
-  .chips span{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .95rem;border-radius:999px;border:1.5px solid rgba(126,86,160,.25);font-weight:700;font-size:.92rem;color:var(--roxo-escuro);background:#fff;transition:.15s}
-  .chips input:checked+span{background:var(--roxo);border-color:var(--roxo);color:#fff}
-  .chips input:focus-visible+span{outline:3px solid var(--amarelo);outline-offset:2px}
-  .resumo{position:sticky;top:88px;background:var(--roxo);color:#fff;border-radius:var(--raio);padding:clamp(1.3rem,3vw,1.8rem);box-shadow:var(--sombra)}
-  .resumo h3{font-size:1.5rem;margin-bottom:.8rem}
-  .resumo dl{margin:0 0 1.2rem;display:grid}
-  .resumo dl div{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px solid rgba(255,255,255,.16)}
-  .resumo dt{color:#D9C4F5;font-size:.88rem;font-weight:700;flex:none}
-  .resumo dd{margin:0;text-align:right;font-weight:700;overflow-wrap:anywhere}
-  .resumo .btn{width:100%}
-  .resumo-nota{font-size:.85rem;color:#E9DCFA;margin:.6rem 0 1rem;text-align:center}
-  .mini-passos{margin:0;padding-left:1.2rem;color:#F1E6FF;font-size:.92rem;display:grid;gap:.2rem}
-  @media (max-width:1100px){.temas-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-  @media (max-width:960px){.monte-grid,.aval-grid{grid-template-columns:1fr}.resumo{position:static}}
-  @media (max-width:600px){.temas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.campo-2{grid-template-columns:1fr}.tema{min-height:130px}}
-  @media (max-width:960px){
-    .hero-grid,.chica-grid,.inc-grid,.faq-grid,.contato-grid{grid-template-columns:1fr}
-    .hero-foto{max-width:560px;margin:1rem auto 0}
-    .stats-grid{grid-template-columns:repeat(2,1fr);gap:.4rem}
-    .stat:nth-child(2){border-right:0}
-    .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px dashed rgba(126,86,160,.18);padding-bottom:1rem}
-    .cards{grid-template-columns:repeat(2,1fr)}
-    .steps{grid-template-columns:1fr;gap:1.8rem}
-    .galeria{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:190px}
-    .lista{grid-template-columns:repeat(2,1fr)}
-    .chica-arte{min-height:0;max-width:420px;width:100%;margin-inline:auto}
-    .chica-arte img{height:260px}
-    nav.links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--creme);flex-direction:column;align-items:stretch;gap:0;padding:.6rem 4vw 1.2rem;border-bottom:1px solid rgba(126,86,160,.14);box-shadow:0 20px 30px -20px rgba(0,0,0,.3)}
-    nav.links.open{display:flex}
-    nav.links a{padding:.8rem 0;border-bottom:1px solid rgba(126,86,160,.08)}
-    nav.links .menu-cta{margin-top:.8rem;border:0;text-align:center;background:var(--verde);color:#fff;border-radius:999px;padding:.8rem}
-    .burger{display:block}
-    .nav-cta{display:none}
-  }
-  @media (min-width:961px){nav.links .menu-cta{display:none}}
-  @media (max-width:600px){
-    .brand img{width:142px}
-    .cards,.lista{grid-template-columns:1fr}
-    .galeria{grid-auto-rows:160px;gap:.6rem}
-    .galeria figcaption{font-size:.8rem;padding:1.4rem .7rem .6rem}
-    .hero-actions .btn,.contato-actions .btn,.sec-cta .btn{width:100%}
-    .hero-foto .selo{width:84px;height:84px;font-size:.85rem}
-    .hero-foto .selo b{font-size:1.3rem}
-  }
-  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* ===== TEMAS ===== */
+.temas{background:var(--creme)}
+.temas-grid{display:flex;flex-wrap:wrap;gap:12px}
+.tema{--c:var(--sol);position:relative;cursor:pointer;border:2px solid var(--noite);background:transparent;border-radius:99px;padding:14px 24px 14px 16px;display:inline-flex;align-items:center;gap:12px;font-family:var(--d1);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(20px,1.8vw,28px);color:var(--noite);overflow:hidden;isolation:isolate;transition:color .4s,transform .5s var(--pop)}
+.tema::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c);clip-path:circle(0 at 28px 50%);transition:clip-path .7s var(--ease)}
+.tema:hover::before,.tema.escolhido::before{clip-path:circle(150% at 28px 50%)}
+.tema:hover{transform:translateY(-3px)}
+.tema-cor{width:24px;height:24px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 2px var(--noite)}
+.tema small{font-family:var(--t1);font-weight:700;text-transform:none;letter-spacing:0;font-size:13px;opacity:.7}
+.tema.escolhido{box-shadow:0 0 0 3px var(--noite)}
 
-  /* ===== v4: identidade visual ===== */
-  h1,h2,h3{font-weight:600;letter-spacing:0}
-  .gi{display:inline-block;width:.62em;height:1.15em;flex:none;background:currentColor;-webkit-mask:url(/img/girafa-h.png) center/contain no-repeat;mask:url(/img/girafa-h.png) center/contain no-repeat;transform:translateY(-.08em)}
-  .btn .gi{width:.7em;height:1.25em}
-  .btn-roxo{background:var(--roxo-marca);color:#fff;box-shadow:0 10px 22px -10px rgba(126,86,160,.9)}
-  .btn-roxo:hover{background:var(--roxo)}
-  .btn-lilas{background:var(--lilas);color:#fff}
-  .btn-amarelo:hover{background:#FFD35E}
-  .tema-cor{display:grid;place-items:center;width:52px;height:52px}
-  .tema-cor::after{content:"";width:24px;height:42px;background:#fff;-webkit-mask:url(/img/girafa-h.png) center/contain no-repeat;mask:url(/img/girafa-h.png) center/contain no-repeat;transition:transform .25s}
-  .tema:hover .tema-cor::after{transform:translateY(-3px) rotate(-6deg)}
-  .tema[data-tema="Girafinha Chica"]{background:#FFF4D2;border-color:#FEC22C}
-  .tema[data-tema="Girafinha Chica"] .tema-cor::after{background:var(--roxo-escuro)}
-  .hero{background:radial-gradient(120% 90% at 85% 10%,#A06ACC 0%,#946CAD 38%,#6E4793 100%)}
-  .hero h1{font-weight:600}
-  .hero-chica{position:absolute;left:-46px;bottom:-26px;width:118px;filter:drop-shadow(0 10px 16px rgba(0,0,0,.3));transform:rotate(-12deg);animation:espia 5s ease-in-out infinite}
-  @keyframes espia{0%,100%{transform:rotate(-12deg) translateY(0)}50%{transform:rotate(-6deg) translateY(-8px)}}
-  @media (prefers-reduced-motion:reduce){.hero-chica{animation:none}}
-  .brand-strip{background:var(--amarelo);color:var(--roxo-escuro);overflow:hidden;white-space:nowrap;font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.05rem;padding:.6rem 0}
-  .brand-strip .trilho{display:inline-flex;gap:2.2rem;animation:corre 38s linear infinite;padding-left:2rem}
-  .brand-strip span{display:inline-flex;align-items:center;gap:.6rem}
-  .brand-strip .gi{color:var(--laranja)}
-  @keyframes corre{to{transform:translateX(-50%)}}
-  @media (prefers-reduced-motion:reduce){.brand-strip .trilho{animation:none}}
-  /* decoracoes reais */
-  .decor{background:var(--roxo-escuro);color:#fff;position:relative;overflow:hidden}
-  .decor::before{content:"";position:absolute;inset:0;opacity:.07;background-image:radial-gradient(circle at 20% 30%,#FEC22C 0 14px,transparent 15px),radial-gradient(circle at 70% 60%,#FEC22C 0 18px,transparent 19px),radial-gradient(circle at 45% 85%,#FEC22C 0 11px,transparent 12px);background-size:120px 120px}
-  .decor .sec-head h2{color:#fff}.decor .sec-head p{color:#E3D6F2}
-  .decor .eyebrow{color:var(--amarelo)}.decor .eyebrow::before{background:var(--amarelo)}
-  .decor-grid{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;grid-auto-rows:clamp(190px,21vw,270px)}
-  .decor-item{margin:0;position:relative;border-radius:22px;overflow:hidden;background:#2a173f;cursor:zoom-in;box-shadow:0 18px 34px -18px rgba(0,0,0,.6)}
-  .decor-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
-  .decor-item:hover img{transform:scale(1.04)}
-  .decor-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2rem .9rem .8rem;background:linear-gradient(transparent,rgba(30,14,48,.88));display:flex;align-items:flex-end;justify-content:space-between;gap:.6rem}
-  .decor-item figcaption b{font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.1rem;line-height:1.1}
-  .decor-item .quero{font:800 .78rem 'Nunito',sans-serif;background:var(--amarelo);color:var(--roxo-escuro);border:0;border-radius:999px;padding:.45rem .75rem;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;white-space:nowrap}
-  .decor-nota{position:relative;text-align:center;margin:1.4rem auto 0;color:#CDB9EA;font-size:.9rem;max-width:640px}
-  .decor-cta{position:relative;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:1.6rem}
-  .decor-item:first-child{grid-column:span 2;grid-row:span 2}
-  @media (max-width:760px){.decor-grid{grid-template-columns:1fr 1fr;gap:.7rem;grid-auto-rows:150px}.decor-item:first-child{grid-column:span 2;grid-row:span 2}.decor-item figcaption{flex-direction:column;align-items:flex-start;padding:1.6rem .7rem .7rem}.decor-item figcaption b{font-size:.98rem}}
-  .lb{position:fixed;inset:0;z-index:120;background:rgba(20,8,34,.92);display:none;place-items:center;padding:1rem}
-  .lb.on{display:grid}
-  .lb img{max-width:min(1100px,96vw);max-height:84vh;border-radius:16px}
-  .lb p{color:#fff;text-align:center;font-family:'Fredoka',sans-serif;font-size:1.2rem;margin:.7rem 0 0}
-  .lb button{position:absolute;top:14px;right:16px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--roxo-escuro);font-size:1.6rem;cursor:pointer}
-  .rosto-peek{position:absolute;right:clamp(10px,6vw,90px);top:34px;transform:rotate(10deg);width:96px;z-index:2;filter:drop-shadow(0 8px 12px rgba(0,0,0,.25))}
-  .foot-logo img{max-width:200px}
-  @media (max-width:960px){.hero-chica{left:-10px;bottom:-34px;width:92px}.rosto-peek{width:70px;top:22px}}
+/* ===== INCLUSIVA ===== */
+.inclusiva{background:var(--laranja);color:#fff;overflow:hidden}
+.inclusiva .eyebrow{color:#fff}
+.inclusiva .eyebrow i{background:var(--noite);color:var(--sol)}
+.inclusiva .h2{color:#fff}
+.inclusiva .h2 em{color:var(--noite)}
+.inclusiva p{font-size:clamp(17px,.9vw + 10px,20px);color:#fff}
+.inc-aviso{background:rgba(46,31,66,.92);border-radius:24px;padding:22px 24px;margin:26px 0}
+.inc-aviso a{color:var(--sol);font-weight:800}
+.idades{display:grid;gap:16px}
+.idade{display:grid;grid-template-columns:84px 1fr;gap:20px;align-items:center;background:var(--creme);color:var(--noite);border-radius:28px;padding:22px 26px;transition:transform .6s var(--ease)}
+.idade:hover{transform:translateX(-10px) rotate(-1deg)}
+.idade>b{font-family:var(--d1);font-weight:700;font-size:84px;line-height:.8;color:var(--laranja)}
+.idade h3{font-size:34px;text-transform:uppercase;margin-bottom:6px}
+.idade p{margin:0;font-size:16px;color:#4b4250}
+.manchas-band{height:clamp(70px,9vw,130px);background:url(img/manchas.webp) 0 50%/auto 260% repeat-x;animation:band 40s linear infinite}
+@keyframes band{to{background-position:-900px 50%}}
 
-  .logo-inline{display:inline-block;height:1.55em;width:auto;vertical-align:-.42em;margin:0 .1em}
-  /* buffet */
-  .buffet{background:var(--creme)}
-  .buffet-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
-  .buffet-mesa{position:relative;margin:0;border-radius:28px;overflow:hidden;box-shadow:var(--sombra);aspect-ratio:3/4}
-  .buffet-mesa img{width:100%;height:100%;object-fit:cover;display:block}
-  .buffet-mesa figcaption{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.95);border-radius:18px;padding:.85rem 1rem;color:var(--roxo-escuro);display:flex;gap:.7rem;align-items:center}
-  .buffet-mesa figcaption .gi{color:var(--laranja);font-size:1.6rem}
-  .buffet-mesa figcaption b{font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.08rem;display:block}
-  .buffet-mesa figcaption span{font-size:.88rem;line-height:1.35}
-  .buffet-tag{position:absolute;top:16px;left:16px;background:var(--amarelo);color:var(--roxo-escuro);font:600 .95rem 'Fredoka',sans-serif;padding:.4rem .85rem;border-radius:999px;transform:rotate(-4deg)}
-  .buffet h2{font-size:clamp(1.9rem,3.6vw,2.9rem);color:var(--roxo-escuro);margin:.5rem 0 .7rem}
-  .buffet .txt{color:#5B4A6E}
-  .pratos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin:1.3rem 0}
-  .prato{margin:0;position:relative;border-radius:18px;overflow:hidden;aspect-ratio:1;background:#eee}
-  .prato img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
-  .prato:hover img{transform:scale(1.06)}
-  .prato figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.4rem .6rem .55rem;background:linear-gradient(transparent,rgba(30,14,48,.82));color:#fff;font:600 .9rem/1.15 'Fredoka',sans-serif}
-  .buffet-lista{list-style:none;padding:0;margin:0 0 1.4rem;display:grid;grid-template-columns:1fr 1fr;gap:.45rem 1rem}
-  .buffet-lista li{display:flex;gap:.5rem;align-items:flex-start;font-weight:700;color:var(--roxo-escuro);font-size:.95rem}
-  .buffet-lista .gi{color:var(--laranja);margin-top:.15em}
-  .buffet-acoes{display:flex;flex-wrap:wrap;gap:.7rem}
-  @media (max-width:960px){.buffet-grid{grid-template-columns:1fr}.buffet-mesa{aspect-ratio:4/5;max-width:520px;width:100%;margin-inline:auto}}
-  @media (max-width:600px){.pratos{grid-template-columns:repeat(2,minmax(0,1fr))}.buffet-lista{grid-template-columns:1fr}}
+/* ===== AVALIAÇÕES ===== */
+.avaliacoes{background:var(--creme)}
+.aval-topo{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:50px}
+.nota{display:flex;align-items:flex-end;gap:20px}
+.nota b{font-family:var(--d1);font-weight:700;font-size:clamp(120px,15vw,230px);line-height:.78;color:var(--roxo)}
+.nota span{font-family:var(--d1);font-weight:600;text-transform:uppercase;font-size:24px;line-height:1.05;color:var(--noite);padding-bottom:10px}
+.nota .estrelas{color:var(--sol);-webkit-text-stroke:1px var(--noite);font-size:30px;letter-spacing:.06em;display:block}
+.aval-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.aval{margin:0;background:#fff;border-radius:28px;padding:34px 30px;box-shadow:var(--sombra);display:flex;flex-direction:column;justify-content:space-between;gap:20px;transition:transform .6s var(--ease)}
+.aval:nth-child(2){background:var(--roxo);color:#fff;translate:0 30px}
+.aval:hover{transform:translateY(-8px) rotate(-.6deg)}
+.aval blockquote{margin:0;font-family:var(--d1);font-weight:500;font-size:clamp(24px,2vw,30px);line-height:1.1}
+.aval figcaption{font-size:14px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.aval .q{font-family:var(--d1);font-size:90px;line-height:.5;color:var(--laranja);height:34px}
+.aval:nth-child(2) .q{color:var(--sol)}
+@media(max-width:900px){.aval-grid{grid-template-columns:1fr}.aval:nth-child(2){translate:none}}
+
+/* ===== MONTE ===== */
+.monte{background:var(--noite);color:var(--creme)}
+.monte .eyebrow{color:var(--sol)}
+.monte .h2{color:var(--creme)}
+.monte .h2 em{color:var(--sol)}
+.monte .sec-head p{color:#D9CCE6}
+.monte-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:clamp(20px,3vw,40px);align-items:start}
+.monte-form{background:var(--creme);color:var(--noite);border-radius:32px;padding:clamp(22px,3vw,40px);display:grid;gap:18px}
+.campo{display:grid;gap:7px;border:0;margin:0;padding:0;min-width:0}
+.campo>span,.campo legend{font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--roxo-t);padding:0}
+.campo small{font-weight:600;text-transform:none;letter-spacing:0;opacity:.7}
+.campo-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.campo input[type=text],.campo input[type=date],.campo select,.campo textarea{font:inherit;font-size:17px;width:100%;padding:14px 16px;border:2px solid rgba(46,31,66,.16);border-radius:16px;background:#fff;color:var(--noite);transition:border-color .3s,box-shadow .3s}
+.campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--roxo);box-shadow:0 0 0 4px rgba(122,79,152,.15);outline:none}
+.campo output{color:var(--laranja-t);font-weight:800}
+input[type=range]{width:100%;accent-color:var(--laranja);height:30px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:10px 16px;border-radius:99px;border:2px solid rgba(46,31,66,.18);font-weight:700;font-size:15px;background:#fff;transition:background .3s,border-color .3s,color .3s,transform .4s var(--pop)}
+.chips input:checked+span{background:var(--roxo);border-color:var(--roxo);color:#fff;transform:scale(1.04)}
+.chips input:focus-visible+span{outline:3px solid var(--violeta);outline-offset:2px}
+.resumo{position:sticky;top:100px;background:var(--sol);color:var(--noite);border-radius:32px;padding:clamp(22px,3vw,36px);box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.resumo h3{font-size:44px;text-transform:uppercase;margin-bottom:16px}
+.resumo dl{margin:0 0 22px;display:grid;gap:0}
+.resumo dl div{display:grid;grid-template-columns:120px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid rgba(46,31,66,.18);font-size:15px}
+.resumo dt{font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:12px;padding-top:3px}
+.resumo dd{margin:0;font-weight:700}
+.resumo .btn{width:100%}
+.resumo-nota{font-size:14px;margin:12px 0 18px;opacity:.8}
+.mini-passos{margin:0;padding:0;list-style:none;counter-reset:p;display:grid;gap:8px}
+.mini-passos li{counter-increment:p;display:flex;gap:10px;align-items:center;font-weight:700;font-size:15px}
+.mini-passos li::before{content:counter(p);width:28px;height:28px;border-radius:50%;background:var(--noite);color:var(--sol);display:grid;place-items:center;font-family:var(--d1);font-weight:700;flex:0 0 28px}
+@media(max-width:960px){.monte-grid{grid-template-columns:1fr}.resumo{position:static}}
+@media(max-width:560px){.campo-2{grid-template-columns:1fr}}
+
+/* ===== FAQ ===== */
+.faq{background:var(--creme)}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,100px);align-items:start}
+.faq-grid>div:first-child{position:sticky;top:110px}
+.faq details{border-bottom:2px solid var(--noite)}
+.faq details:first-child{border-top:2px solid var(--noite)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 4px;font-family:var(--d1);font-weight:600;text-transform:uppercase;font-size:clamp(22px,2vw,30px);line-height:1.05;color:var(--noite);transition:color .3s}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--roxo)}
+.faq summary::after{content:"+";flex:0 0 44px;height:44px;border-radius:50%;background:var(--sol);display:grid;place-items:center;font-family:var(--t1);font-size:26px;font-weight:700;transition:transform .5s var(--ease),background .3s}
+.faq details[open] summary::after{transform:rotate(135deg);background:var(--laranja);color:#fff}
+.faq .resp{overflow:hidden}
+.faq .resp p{padding:0 60px 24px 4px;margin:0;font-size:17px;color:#4b4250}
+.faq .resp a{color:var(--roxo);font-weight:800}
+@media(max-width:900px){.faq-grid{grid-template-columns:1fr}.faq-grid>div:first-child{position:static}}
+
+/* ===== CONTATO (cartão final do teaser) ===== */
+.contato{background:var(--roxo);color:#fff;overflow:hidden;padding-bottom:clamp(60px,8vw,110px)}
+.contato::before{content:"";position:absolute;inset:0;background:url(img/manchas.webp) center/700px;opacity:.09;mix-blend-mode:luminosity}
+.cartao{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,80px);align-items:center}
+.cartao .logo-g{width:min(100%,520px);margin-bottom:10px}
+.cartao h2{font-size:clamp(46px,6vw,92px);text-transform:uppercase;color:var(--sol);margin:10px 0 18px}
+.cartao p{font-size:clamp(17px,.9vw + 10px,20px);max-width:34rem;color:#F5ECFA}
+.contato-acoes{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 30px}
+.ligar-aviso{flex-basis:100%;margin:2px 0 0;font-size:15px;color:#fff;background:rgba(46,31,66,.5);border-radius:14px;padding:10px 14px}
+.info{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:20px 30px}
+.info li{display:flex;gap:14px;align-items:flex-start}
+.info svg{width:24px;height:24px;flex:0 0 24px;fill:none;stroke:var(--sol);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-top:3px}
+.info b{display:block;font-family:var(--d1);font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:15px;color:var(--sol)}
+.info span,.info a{font-size:16px}
+.info a{font-weight:700;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:4px}
+.fotos3{position:relative;height:clamp(420px,46vw,600px)}
+.fotos3 a{position:absolute;display:block;border-radius:30px;overflow:hidden;border:6px solid var(--creme);box-shadow:0 40px 60px -30px rgba(0,0,0,.6);transition:transform .7s var(--ease)}
+.fotos3 img{width:100%;height:100%;object-fit:cover}
+.fotos3 a:nth-child(1){width:58%;aspect-ratio:4/5;left:0;top:6%;rotate:-6deg;border-radius:200px 200px 30px 30px}
+.fotos3 a:nth-child(2){width:52%;aspect-ratio:1;right:0;top:0;rotate:5deg}
+.fotos3 a:nth-child(3){width:50%;aspect-ratio:1;right:10%;bottom:0;rotate:-2deg;border-radius:50%}
+.fotos3 a:hover{transform:scale(1.04);z-index:3}
+.ig-tag{position:absolute;left:4%;bottom:4%;z-index:4;background:var(--sol);color:var(--noite);font-family:var(--d1);font-weight:600;text-transform:uppercase;letter-spacing:.08em;padding:12px 18px;border-radius:99px;rotate:-4deg;text-decoration:none}
+@media(max-width:900px){.cartao{grid-template-columns:1fr}.info{grid-template-columns:1fr}}
+
+/* ===== FOOTER ===== */
+footer{background:var(--noite);color:#D9CCE6;padding:70px 0 40px;overflow:hidden}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:30px;padding-bottom:40px;border-bottom:1px solid rgba(255,240,218,.14)}
+.foot img{width:220px}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.foot nav a{text-decoration:none;font-family:var(--d1);font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:15px;color:var(--creme);transition:color .3s}
+.foot nav a:hover{color:var(--sol)}
+.foot-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:24px;font-size:14px}
+.foot-mega{font-family:var(--d1);font-weight:700;text-transform:uppercase;font-size:clamp(70px,16vw,260px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(255,240,218,.22);white-space:nowrap;margin-top:50px;letter-spacing:-.01em;user-select:none}
+
+/* ===== WhatsApp flutuante ===== */
+.wpp{position:fixed;right:18px;bottom:18px;z-index:90;width:62px;height:62px;border-radius:50%;background:var(--wpp);color:#fff;display:grid;place-items:center;box-shadow:0 16px 30px -10px rgba(0,0,0,.45);transform:scale(0);transition:transform .6s var(--pop)}
+.wpp.on{transform:none}
+.wpp svg{width:32px;height:32px;fill:currentColor}
+.wpp::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wpp);animation:ping 2.4s var(--ease) infinite}
+@keyframes ping{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
+
+/* ===== cursor bolha (apenas mouse) ===== */
+.cur{position:fixed;left:0;top:0;z-index:150;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;background:var(--sol);color:var(--noite);display:grid;place-items:center;font-family:var(--d1);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:15px;pointer-events:none;scale:0;transition:scale .45s var(--pop)}
+.cur.on{scale:1}
+
+/* ===== movimento reduzido ===== */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important}
+  [data-rv],.ln>span{opacity:1!important;transform:none!important}
+  .img-rv{clip-path:none!important}.img-rv img,.img-rv video{transform:none!important}
+  .intro{display:none}
+  .buffet::before{transform:none!important}
+}
 </style>
 </head>
 <body>
+<script>try{if(sessionStorage.getItem('cc-intro')||matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('no-intro')}catch(e){}</script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wpp" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.9-5.2c-.4-.7-.7-1.5-.7-2.2 0-.7.4-1.3.7-1.6.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.5.9 1.1 1.6 1.9 2.1.3.2.5.2.7 0l.6-.7c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.3.1.2.1.7-.1 1.1Z"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1"/></symbol>
+  <symbol id="i-rel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></symbol>
+  <symbol id="i-exp" viewBox="0 0 24 24"><path d="M4 9V4h5v2H6v3H4Zm11-5h5v5h-2V6h-3V4ZM4 15h2v3h3v2H4v-5Zm14 3v-3h2v5h-5v-2h3Z"/></symbol>
+</svg>
+
+<div class="intro" aria-hidden="true">
+  <div class="ishapes">
+    <i class="f f-q c-lar s" style="left:4%;top:24%;width:40%;height:52%;animation-delay:.05s"></i>
+    <i class="f f-c c-lar s" style="right:2%;top:2%;width:26%;aspect-ratio:1;animation-delay:.15s"></i>
+    <i class="f f-arco-d c-lil s" style="left:50%;top:32%;width:30%;height:62%;animation-delay:.25s"></i>
+    <i class="f f-meia c-lil s" style="left:28%;top:8%;width:26%;height:13%;animation-delay:.32s"></i>
+  </div>
+  <img src="img/logo-lilas-h.webp" alt="" width="900" height="207">
+</div>
+<div class="prog" aria-hidden="true"></div>
+<div class="cur" aria-hidden="true">Ver</div>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="nav">
+<header class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="#topo" aria-label="Casa Chica Festas, voltar ao início">
-      <img src="/img/logo-multi.webp" alt="Casa Chica Festas" width="900" height="207">
-    </a>
+    <a class="brand" href="#topo" aria-label="Casa Chica Festas, voltar ao início"><img src="img/logo-multi.webp" alt="Casa Chica Festas" width="900" height="207"></a>
     <nav class="links" id="menu" aria-label="Menu principal">
-      
-      <a href="#festas">Festas</a>
-      <a href="#espaco">O espaço</a>
-      <a href="#buffet">Buffet</a><a href="#decoracao">Decorações</a>
-      <a href="#monte">Monte sua festa</a>
-      <a href="#duvidas">Dúvidas</a>
-      <a href="#contato">Contato</a>
-      <a class="menu-cta" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20a%20minha%20festa%20na%20Casa%20Chica." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+      <a href="#festas">Festas</a><a href="#teasers">Vídeos</a><a href="#espaco">O espaço</a><a href="#buffet">Buffet</a><a href="#decoracao">Decorações</a><a href="#monte">Monte sua festa</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a>
     </nav>
-    <a class="btn btn-wpp nav-cta" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20a%20minha%20festa%20na%20Casa%20Chica." target="_blank" rel="noopener">Pedir orçamento</a>
-    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn btn-wpp nav-cta mag" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20a%20minha%20festa%20na%20Casa%20Chica." target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Orçamento</a>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
+<div class="mmenu" id="mmenu" aria-label="Menu" hidden>
+  <a href="#festas" style="--i:0"><span>Festas</span></a>
+  <a href="#teasers" style="--i:1"><span>Vídeos</span></a>
+  <a href="#espaco" style="--i:2"><span>O espaço</span></a>
+  <a href="#buffet" style="--i:3"><span>Buffet</span></a>
+  <a href="#decoracao" style="--i:4"><span>Decorações</span></a>
+  <a href="#monte" style="--i:5"><span>Monte sua festa</span></a>
+  <a href="#duvidas" style="--i:6"><span>Dúvidas</span></a>
+  <a href="#contato" style="--i:7"><span>Contato</span></a>
+  <a class="btn btn-sol" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20a%20minha%20festa%20na%20Casa%20Chica." target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Pedir orçamento no WhatsApp</a>
+  <p class="mm-info">Av. Nações Unidas, 3066 · Pátria Nova · Novo Hamburgo/RS<br>(51) 99359-3304 · @casachica.festas</p>
+</div>
 
 <main id="topo">
+  <!-- HERO -->
   <section class="hero" id="conteudo" aria-label="Apresentação">
-    <div class="confetti" aria-hidden="true">
-      <i style="left:5%;top:14%;width:10px;height:10px;background:#FEC22C;transform:rotate(20deg)"></i>
-      <i style="left:15%;top:66%;width:8px;height:8px;background:#2FB8C6;border-radius:50%"></i>
-      <i style="left:27%;top:24%;width:12px;height:6px;background:#F37435;transform:rotate(-15deg)"></i>
-      <i style="left:40%;top:9%;width:7px;height:7px;background:#FEC22C;border-radius:50%"></i>
-      <i style="left:47%;top:80%;width:11px;height:6px;background:#FEC22C;transform:rotate(35deg)"></i>
-      <i style="left:62%;top:8%;width:8px;height:8px;background:#F37435;border-radius:50%"></i>
-      <i style="left:90%;top:76%;width:12px;height:6px;background:#2FB8C6;transform:rotate(-25deg)"></i>
-      <i style="left:95%;top:30%;width:9px;height:9px;background:#FEC22C;transform:rotate(12deg)"></i>
-    </div>
+    <i class="f f-c c-sol flt" style="width:clamp(60px,8vw,120px);aspect-ratio:1;left:-2%;top:18%;--fd:-2s" aria-hidden="true" data-par="-.12"></i>
+    <i class="f f-arco c-lil flt" style="width:clamp(40px,5vw,80px);height:clamp(60px,8vw,120px);left:56%;top:13%;--fd:-4s" aria-hidden="true" data-par=".1"></i>
     <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow">Novo Hamburgo · Vale do Sinos</span>
-        <h1>Casa de festas infantil em Novo Hamburgo: datas especiais merecem festas <em>temáticas</em>.</h1>
-        <p class="lead">A Casa Chica é a casa de festas mais inclusiva da região, com mais de 290 m², buffet próprio, equipe de recreação e ambientes pensados para cada faixa etária.</p>
-        <div class="hero-actions">
-          <a class="btn btn-wpp" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20a%20minha%20festa%20na%20Casa%20Chica." target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.9-5.2c-.4-.7-.7-1.5-.7-2.2 0-.7.4-1.3.7-1.6.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.5.9 1.1 1.6 1.9 2.1.3.2.5.2.7 0l.6-.7c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.3.1.2.1.7-.1 1.1Z"/></svg>
-            Pedir orçamento no WhatsApp
-          </a>
-          <a class="btn btn-amarelo" href="#monte"><span class="gi" aria-hidden="true"></span>Montar minha festa</a>
+      <div class="hero-txt">
+        <h1>
+          <span class="kick ln"><span style="--d:.1s">Casa de festas infantil em Novo Hamburgo</span></span>
+          <span class="big"><span class="ln"><span style="--d:.18s">A casa de festas</span></span><span class="ln"><span style="--d:.28s"><em>mais amada</em></span></span><span class="ln"><span style="--d:.38s">da <span class="y">região.</span></span></span></span>
+        </h1>
+        <p class="lead" data-rv style="--d:.5s">Mais de 290 m² de diversão no bairro Pátria Nova, buffet próprio, recreacionistas e ambientes pensados para cada idade. A casa de festas mais inclusiva do Vale do Sinos.</p>
+        <div class="hero-acoes" data-rv style="--d:.6s">
+          <a class="btn btn-wpp mag" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20a%20minha%20festa%20na%20Casa%20Chica." target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Pedir orçamento</a>
+          <a class="btn btn-roxo mag" href="#monte">Montar minha festa <span class="seta">→</span></a>
+        </div>
+        <div class="hero-meta" data-rv style="--d:.7s">
+          <span><b data-count="290">290</b>m² de diversão</span>
+          <span><b data-count="4">4</b>horas de festa</span>
+          <span><b>até <span data-count="100">100</span></b>convidados</span>
+          <span><b>4,9 ★</b>no Google</span>
         </div>
       </div>
-      <div class="hero-foto">
-        <div class="moldura">
-          <img src="/img/vista-aerea-600.webp" srcset="/img/vista-aerea-600.webp 600w, /img/vista-aerea.webp 1100w" sizes="(max-width: 960px) 92vw, 520px" alt="Vista do alto da Casa Chica: playground gigante, mesas, pebolim, xadrez gigante e jardim com grama sintética" width="600" height="600" fetchpriority="high">
+      <div class="hero-v" data-rv="z" style="--d:.3s">
+        <div class="vframe" data-par="-.05">
+          <video id="heroV" muted loop playsinline autoplay preload="metadata" poster="video/teaser-10s.webp" aria-label="Teaser de 10 segundos da Casa Chica: adesivos coloridos, a girafa Chica e fotos do espaço">
+            <source src="video/teaser-10s.mp4" type="video/mp4">
+          </video>
+          <div class="vctl">
+            <button type="button" class="js-pause" aria-label="Pausar vídeo" aria-pressed="false"><svg><use href="#i-pause"/></svg></button>
+            <button type="button" class="js-abrir" data-i="0" aria-label="Assistir em tela cheia"><svg><use href="#i-exp"/></svg></button>
+          </div>
         </div>
-        <img class="hero-chica" src="/img/chica-rosto.webp" alt="" aria-hidden="true" width="300" height="360">
-        <div class="selo" aria-hidden="true"><span><b>290 m²</b>de diversão</span></div>
+        <i class="f f-q c-lar flt" style="width:22%;height:26%;right:-9%;bottom:16%;--fd:-1s" aria-hidden="true"></i>
+        <i class="f f-meia c-lil flt" style="width:24%;height:12%;left:10%;top:-5%;--fd:-3s" aria-hidden="true"></i>
+        <img class="hero-chica flt" src="img/chica-rosto.webp" alt="" width="300" height="360" style="--fd:-5s">
+        <div class="selo" aria-hidden="true">
+          <span class="selo-bg"></span>
+          <svg viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#circ">festa que dá gosto · festa que dá gosto ·</textPath></text></svg>
+          <span class="m"><span><b>290</b>m²</span></span>
+        </div>
       </div>
     </div>
-  </section>
+      </section>
 
-  <div class="stats">
-    <div class="wrap">
-      <div class="stats-grid">
-        <div class="stat"><b>290 m²</b><span>de pura diversão</span></div>
-        <div class="stat"><b>4 horas</b><span>de festa padrão</span></div>
-        <div class="stat"><b>Até 100</b><span>convidados</span></div>
-        <div class="stat"><b>4,9 ★</b><span>no Google, 34 avaliações</span></div>
-      </div>
-    </div>
-  </div>
+  <div class="marq tilt" aria-hidden="true"><div class="marq-t"><span>festa que dá gosto</span><span>buffet próprio</span><span>recreacionistas</span><span>290 m² de diversão</span><span>casa inclusiva</span><span>até 100 convidados</span><span>pátria nova · novo hamburgo</span></div></div>
 
-  <div class="brand-strip" aria-hidden="true"><div class="trilho"><span><i class="gi"></i>Festas temáticas</span><span><i class="gi"></i>Buffet próprio</span><span><i class="gi"></i>Recreacionistas</span><span><i class="gi"></i>290 m² de diversão</span><span><i class="gi"></i>Casa inclusiva</span><span><i class="gi"></i>Até 100 convidados</span><span><i class="gi"></i>Pátria Nova · Novo Hamburgo</span><span><i class="gi"></i>Festas temáticas</span><span><i class="gi"></i>Buffet próprio</span><span><i class="gi"></i>Recreacionistas</span><span><i class="gi"></i>290 m² de diversão</span><span><i class="gi"></i>Casa inclusiva</span><span><i class="gi"></i>Até 100 convidados</span><span><i class="gi"></i>Pátria Nova · Novo Hamburgo</span></div></div>
-
+  <!-- CHICA -->
   <section class="chica" id="chica">
-    <div class="wrap chica-grid">
+    <div class="wrap two">
       <div class="chica-arte">
-        <p>Oi, eu sou a Chica!</p>
-        <img src="/img/chica-girafa.webp" alt="Chica, a girafa mascote da Casa Chica, com chapéu de festa e balão" width="420" height="1688" loading="lazy">
+        <span class="anel" data-par=".08" aria-hidden="true"></span>
+        <i class="f f-c c-sol flt" style="width:70px;aspect-ratio:1;left:8%;top:22%" aria-hidden="true"></i>
+        <i class="f f-q c-lar flt" style="width:50px;height:80px;right:10%;bottom:30%;--fd:-3s" aria-hidden="true"></i>
+        <span class="balao" data-rv="z" style="--d:.3s">oi, eu sou<br>a chica!</span>
+        <img src="img/chica-girafa.webp" alt="Chica, a girafa mascote da Casa Chica, com chapéu de festa e balão" width="420" height="1688" loading="lazy" data-rv style="--d:.1s">
       </div>
       <div>
-        <span class="eyebrow">A nossa anfitriã</span>
-        <h2>Oi, eu sou a Chica.</h2>
-        <p class="txt">Sou uma girafa que adora festa, e a minha casa nasceu de um desejo simples: criar um espaço para eventos que funcionasse de verdade para todo mundo. Não só para as crianças, mas também para as famílias que querem celebrar com tranquilidade.</p>
-        <p class="txt">Aqui, cada ambiente respeita as faixas etárias: os pequenos brincam com segurança, os maiores têm desafios à altura e os adultos conseguem, enfim, sentar e aproveitar a festa.</p>
-        <blockquote class="quote">“Alegria é comemorar a vida com você.”</blockquote>
+        <span class="eyebrow" data-rv><i>01</i>A nossa anfitriã</span>
+        <h2 class="h2"><span class="ln"><span>Uma girafa</span></span><span class="ln"><span style="--d:.08s">que <em>adora</em></span></span><span class="ln"><span style="--d:.16s">festa.</span></span></h2>
+        <p data-rv>Sou a Chica, e a minha casa nasceu de um desejo simples: criar um espaço para eventos que funcionasse de verdade para todo mundo. Não só para as crianças, mas também para as famílias que querem celebrar com tranquilidade.</p>
+        <p data-rv style="--d:.1s">Aqui, cada ambiente respeita as faixas etárias: os pequenos brincam com segurança, os maiores têm desafios à altura e os adultos conseguem, enfim, sentar e aproveitar a festa.</p>
+        <blockquote class="quote" data-rv style="--d:.2s">“Alegria é comemorar a vida com você.”</blockquote>
       </div>
     </div>
   </section>
 
-  <section class="eventos" id="festas">
+  <!-- FESTAS -->
+  <section class="festas" id="festas">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Para cada momento</span>
-        <h2>Que tipo de festa você quer fazer?</h2>
-        <p>Toque na sua ocasião para pedir um orçamento pelo WhatsApp, já com o tipo de evento escrito.</p>
+        <span class="eyebrow" data-rv><i>02</i>Para cada momento</span>
+        <h2 class="h2"><span class="ln"><span>Que festa</span></span><span class="ln"><span style="--d:.08s">vamos <em>fazer?</em></span></span></h2>
+        <p data-rv>Toque na sua ocasião para pedir um orçamento pelo WhatsApp, já com o tipo de evento escrito.</p>
       </div>
-      <div class="cards">
-        <a class="card" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20um%20anivers%C3%A1rio%20infantil%20na%20Casa%20Chica." target="_blank" rel="noopener">
-          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20v-6h12v6M12 14V8M12 8c0-2 1.5-3 3-3s3 1 3 3H12ZM12 8c0-2-1.5-3-3-3S6 6 6 8h6Z"/></svg></div>
-          <h3>Aniversário infantil</h3>
-          <p>Tema escolhido a dedo, espaço amplo e diversão do começo ao fim.</p>
-          <span class="mais">Pedir orçamento →</span>
-        </a>
-        <a class="card" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20um%20ch%C3%A1%20de%20beb%C3%AA%20na%20Casa%20Chica." target="_blank" rel="noopener">
-          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 12c0 4.6-7 9-7 9Z"/></svg></div>
-          <h3>Chá de bebê</h3>
-          <p>Um encontro leve e acolhedor para receber quem vem chegando, com espaço de sobra para a família.</p>
-          <span class="mais">Pedir orçamento →</span>
-        </a>
-        <a class="card" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20um%20ch%C3%A1%20revela%C3%A7%C3%A3o%20na%20Casa%20Chica." target="_blank" rel="noopener">
-          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg></div>
-          <h3>Chá revelação</h3>
-          <p>Aquele momento de surpresa que merece cenário à altura e uma plateia animada.</p>
-          <span class="mais">Pedir orçamento →</span>
-        </a>
-        <a class="card" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20uma%20formatura%20ou%20confraterniza%C3%A7%C3%A3o%20na%20Casa%20Chica." target="_blank" rel="noopener">
-          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5-9-5ZM7 11.5V17c0 1.5 2.2 3 5 3s5-1.5 5-3v-5.5"/></svg></div>
-          <h3>Formaturas e confraternizações</h3>
-          <p>Para celebrar as conquistas dos pequenos e o fim de um ciclo com quem fez parte dele.</p>
-          <span class="mais">Pedir orçamento →</span>
-        </a>
-        <a class="card" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20um%20evento%20corporativo%20na%20Casa%20Chica." target="_blank" rel="noopener">
-          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V9l6-4 6 4v11M9 20v-5h4v5M15 20V11h6v9M3 20h18"/></svg></div>
-          <h3>Eventos corporativos</h3>
-          <p>Confraternizações e encontros de equipe em um espaço descontraído, com estrutura completa.</p>
-          <span class="mais">Pedir orçamento →</span>
-        </a>
-        <a class="card" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20uma%20festa%20tem%C3%A1tica%20na%20Casa%20Chica." target="_blank" rel="noopener">
-          <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.4 5.2 5.6.7-4.1 3.9 1.1 5.6L12 15.7 6.9 18.4 8 12.8 3.9 8.9l5.6-.7L12 3Z"/></svg></div>
-          <h3>Outras celebrações</h3>
-          <p>Tem outra data especial? Conte a sua ideia que a gente monta o cenário que combina com a sua história.</p>
-          <span class="mais">Pedir orçamento →</span>
-        </a>
+      <div class="festas-lista">
+        <a class="festa" data-rv style="--c:var(--sol)" data-img="img/decor-safari-640.webp" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20um%20anivers%C3%A1rio%20infantil%20na%20Casa%20Chica." target="_blank" rel="noopener"><span class="n">01</span><div><h3>Aniversário infantil</h3><p>Tema escolhido a dedo, espaço amplo e diversão do começo ao fim.</p></div><span class="ir" aria-hidden="true">→</span></a>
+        <a class="festa" data-rv style="--c:#F7C9DD" data-img="img/decor-rosa-640.webp" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20um%20ch%C3%A1%20de%20beb%C3%AA%20na%20Casa%20Chica." target="_blank" rel="noopener"><span class="n">02</span><div><h3>Chá de bebê</h3><p>Um encontro leve e acolhedor para receber quem vem chegando, com espaço de sobra para a família.</p></div><span class="ir" aria-hidden="true">→</span></a>
+        <a class="festa" data-rv style="--c:var(--lavanda)" data-img="img/decor-confeitaria-640.webp" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20um%20ch%C3%A1%20revela%C3%A7%C3%A3o%20na%20Casa%20Chica." target="_blank" rel="noopener"><span class="n">03</span><div><h3>Chá revelação</h3><p>Aquele momento de surpresa que merece cenário à altura e uma plateia animada.</p></div><span class="ir" aria-hidden="true">→</span></a>
+        <a class="festa" data-rv style="--c:#FFD9BF" data-img="img/faz-de-conta.webp" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20uma%20formatura%20ou%20confraterniza%C3%A7%C3%A3o%20na%20Casa%20Chica." target="_blank" rel="noopener"><span class="n">04</span><div><h3>Formaturas e confraternizações</h3><p>Para celebrar as conquistas dos pequenos e o fim de um ciclo com quem fez parte dele.</p></div><span class="ir" aria-hidden="true">→</span></a>
+        <a class="festa" data-rv style="--c:#D7EFC4" data-img="img/bar-mesas-altas.webp" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20um%20evento%20corporativo%20na%20Casa%20Chica." target="_blank" rel="noopener"><span class="n">05</span><div><h3>Eventos corporativos</h3><p>Confraternizações e encontros de equipe em um espaço descontraído, com estrutura completa.</p></div><span class="ir" aria-hidden="true">→</span></a>
+        <a class="festa" data-rv style="--c:#CDEFF7" data-img="img/decor-fazendinha-2-640.webp" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20uma%20festa%20tem%C3%A1tica%20na%20Casa%20Chica." target="_blank" rel="noopener"><span class="n">06</span><div><h3>Outras celebrações</h3><p>Tem outra data especial? Conte a sua ideia que a gente monta o cenário que combina com a sua história.</p></div><span class="ir" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="festa-img" aria-hidden="true"><img alt=""></div>
+  </section>
+
+  <!-- TEASERS -->
+  <section class="cinema" id="teasers">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-rv><i>03</i>A festa em movimento</span>
+        <h2 class="h2"><span class="ln"><span>Dá o play</span></span><span class="ln"><span style="--d:.08s">e vem <em>brincar.</em></span></span></h2>
+        <p data-rv>Três vídeos curtos para sentir o clima da Casa Chica antes de vir conhecer pessoalmente. Toque em qualquer um para assistir em tela cheia.</p>
+      </div>
+      <div class="tz-grid">
+        <figure class="tz" data-rv style="--d:0s" data-i="1">
+          <div class="vframe"><video muted loop playsinline preload="none" poster="video/teaser-15s-espaco.webp" data-src="video/teaser-15s-espaco.mp4" aria-label="Tour de 15 segundos pelo espaço da Casa Chica: cantinho de brincar, brinquedão gigante, xadrez gigante e piscina de bolinhas"></video>
+            <button type="button" class="play js-abrir" data-i="1"><i><svg><use href="#i-play"/></svg></i>Assistir</button></div>
+          <figcaption><b>Tour pelo espaço</b>15 s · cantinho de brincar, brinquedão, xadrez gigante e piscina de bolinhas</figcaption>
+        </figure>
+        <figure class="tz" data-rv style="--d:.12s" data-i="0">
+          <div class="vframe"><video muted loop playsinline preload="none" poster="video/teaser-10s.webp" data-src="video/teaser-10s.mp4" aria-label="Teaser de 10 segundos: a casa de festas mais amada da região"></video>
+            <button type="button" class="play js-abrir" data-i="0"><i><svg><use href="#i-play"/></svg></i>Assistir</button></div>
+          <figcaption><b>A mais amada da região</b>10 s · adesivos, a Chica e fotos do espaço</figcaption>
+        </figure>
+        <figure class="tz" data-rv style="--d:.24s" data-i="2">
+          <div class="vframe"><video muted loop playsinline preload="none" poster="video/teaser-10s-chica.webp" data-src="video/teaser-10s-chica.mp4" aria-label="Teaser de 10 segundos com a girafa Chica: oi, eu sou a Chica, venha brincar com a gente"></video>
+            <button type="button" class="play js-abrir" data-i="2"><i><svg><use href="#i-play"/></svg></i>Assistir</button></div>
+          <figcaption><b>Oi, eu sou a Chica!</b>10 s · a girafa mais animada da festa</figcaption>
+        </figure>
+      </div>
+      <div class="tz-passos">
+        <div class="tz-passo" data-rv><b>Agende uma visita</b><p>Venha ver de perto tudo o que aparece nos vídeos, com horário marcado pelo WhatsApp.</p></div>
+        <div class="tz-passo" data-rv style="--d:.1s"><b>Monte sua festa</b><p>Escolha tipo, data, tema e convidados. A mensagem fica pronta para enviar.</p></div>
+        <div class="tz-passo" data-rv style="--d:.2s"><b>Receba a proposta</b><p>A nossa equipe responde com um orçamento feito para o seu momento.</p></div>
       </div>
     </div>
   </section>
+  <dialog class="player" id="player" aria-label="Vídeo da Casa Chica">
+    <div class="player-in">
+      <video controls playsinline loop></video>
+      <button type="button" class="pfechar" aria-label="Fechar vídeo">×</button>
+      <button type="button" class="pnav pprev" aria-label="Vídeo anterior">←</button>
+      <button type="button" class="pnav pnext" aria-label="Próximo vídeo">→</button>
+      <p class="ptit"></p>
+    </div>
+  </dialog>
 
+  <!-- ESPAÇO -->
   <section class="espaco" id="espaco">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">O espaço</span>
-        <h2>Mais de 290 m² de pura diversão em Novo Hamburgo</h2>
-        <p>Salão amplo e claro para até 100 convidados, playground gigante, cantinho do faz de conta, campinho, jogos para os maiores e bar com mesas para os adultos acompanharem tudo de perto.</p>
+        <span class="eyebrow" data-rv><i>04</i>O espaço</span>
+        <h2 class="h2"><span class="ln"><span>290 m² de</span></span><span class="ln"><span style="--d:.08s"><em>pura diversão</em></span></span></h2>
+        <p data-rv>Salão amplo e claro para até 100 convidados, playground gigante, cantinho do faz de conta, campinho, jogos para os maiores e bar com mesas para os adultos acompanharem tudo de perto.</p>
       </div>
-      <div class="galeria">
-        <figure class="largo">
-          <img src="/img/salao-casa-chica.webp" alt="Salão principal da Casa Chica com mesas de madeira, a girafa Chica na parede e o playground ao fundo" width="1600" height="1067" loading="lazy">
-          <figcaption>Salão principal amplo e claro</figcaption>
-        </figure>
-        <figure class="alto">
-          <img src="/img/playground-grande.webp" alt="Playground gigante de três andares com escorregadores, tubos e piscina de bolinhas" width="1000" height="1000" loading="lazy">
-          <figcaption>Playground gigante com piscina de bolinhas</figcaption>
-        </figure>
-        <figure>
-          <img src="/img/faz-de-conta.webp" alt="Cantinho do faz de conta com casinhas de madeira, cozinha, oficina e mesinha de desenho" width="900" height="900" loading="lazy">
-          <figcaption>Cantinho do faz de conta</figcaption>
-        </figure>
-        <figure>
-          <img src="/img/playground-escorregador.webp" alt="Escorregadores em espiral coloridos dentro do playground" width="800" height="800" loading="lazy">
-          <figcaption>Escorregadores em espiral</figcaption>
-        </figure>
-        <figure class="largo">
-          <img src="/img/bar-mesas-altas.webp" alt="Bar com balcão de madeira, parede laranja, geladeira e mesas altas para os adultos" width="1400" height="934" loading="lazy">
-          <figcaption>Bar e mesas altas para os adultos</figcaption>
-        </figure>
-        <figure>
-          <img src="/img/xadrez-gigante.webp" alt="Xadrez gigante com peças azuis e laranja sobre grama sintética" width="700" height="700" loading="lazy">
-          <figcaption>Xadrez gigante</figcaption>
-        </figure>
-        <figure>
-          <img src="/img/pebolim.webp" alt="Mesa de pebolim sobre grama sintética" width="700" height="700" loading="lazy">
-          <figcaption>Pebolim</figcaption>
-        </figure>
-        <figure>
-          <img src="/img/cama-elastica.webp" alt="Piscina de bolinhas Tombo Legal com rede de proteção" width="700" height="700" loading="lazy">
-          <figcaption>Piscina de bolinhas Tombo Legal</figcaption>
-        </figure>
-        <figure>
-          <img src="/img/campinho.webp" alt="Campinho de futebol com grama sintética e golzinho" width="700" height="700" loading="lazy">
-          <figcaption>Campinho de futebol</figcaption>
-        </figure>
-        <figure>
-          <img src="/img/jogos.webp" alt="Air hockey, sofá e videogame no cantinho dos maiores" width="900" height="900" loading="lazy">
-          <figcaption>Air hockey e videogame</figcaption>
-        </figure>
-        <figure>
-          <img src="/img/playground.webp" alt="Cama elástica com rede de proteção, escorregador amarelo e balanço" width="900" height="900" loading="lazy">
-          <figcaption>Cama elástica com rede de proteção</figcaption>
-        </figure>
-        <figure class="largo">
-          <img src="/img/girafa-parede.webp" alt="Girafa pintada na parede brincando com bola de basquete" width="900" height="600" loading="lazy">
-          <figcaption>A Chica está em todo canto</figcaption>
-        </figure>
+    </div>
+    <div class="hs" id="hs">
+      <div class="hs-sticky">
+        <div class="hs-track" id="hs-track">
+          <figure class="hs-item w"><img src="img/salao-casa-chica.webp" alt="Salão principal da Casa Chica com mesas de madeira, a girafa Chica na parede e o playground ao fundo" width="1600" height="1067" loading="lazy"><figcaption><span>Salão principal amplo e claro</span></figcaption></figure>
+          <figure class="hs-item p"><img src="img/playground-grande.webp" alt="Playground gigante de três andares com escorregadores, tubos e piscina de bolinhas" width="1000" height="1000" loading="lazy"><figcaption><span>Playground gigante</span></figcaption></figure>
+          <figure class="hs-item q"><img src="img/faz-de-conta.webp" alt="Cantinho do faz de conta com casinhas de madeira, cozinha, oficina e mesinha de desenho" width="900" height="900" loading="lazy"><figcaption><span>Cantinho do faz de conta</span></figcaption></figure>
+          <figure class="hs-item p"><img src="img/playground-escorregador.webp" alt="Escorregadores em espiral coloridos dentro do playground" width="800" height="800" loading="lazy"><figcaption><span>Escorregadores em espiral</span></figcaption></figure>
+          <figure class="hs-item w"><img src="img/bar-mesas-altas.webp" alt="Bar com balcão de madeira, parede laranja, geladeira e mesas altas para os adultos" width="1400" height="934" loading="lazy"><figcaption><span>Bar e mesas altas para os adultos</span></figcaption></figure>
+          <figure class="hs-item q"><img src="img/xadrez-gigante.webp" alt="Xadrez gigante com peças azuis e laranja sobre grama sintética" width="700" height="700" loading="lazy"><figcaption><span>Xadrez gigante</span></figcaption></figure>
+          <figure class="hs-item q"><img src="img/pebolim.webp" alt="Mesa de pebolim sobre grama sintética" width="700" height="700" loading="lazy"><figcaption><span>Pebolim</span></figcaption></figure>
+          <figure class="hs-item p"><img src="img/cama-elastica.webp" alt="Piscina de bolinhas Tombo Legal com rede de proteção" width="700" height="700" loading="lazy"><figcaption><span>Piscina de bolinhas</span></figcaption></figure>
+          <figure class="hs-item q"><img src="img/campinho.webp" alt="Campinho de futebol com grama sintética e golzinho" width="700" height="700" loading="lazy"><figcaption><span>Campinho de futebol</span></figcaption></figure>
+          <figure class="hs-item q"><img src="img/jogos.webp" alt="Air hockey, sofá e videogame no cantinho dos maiores" width="900" height="900" loading="lazy"><figcaption><span>Air hockey e videogame</span></figcaption></figure>
+          <figure class="hs-item p"><img src="img/playground.webp" alt="Cama elástica com rede de proteção, escorregador amarelo e balanço" width="900" height="900" loading="lazy"><figcaption><span>Cama elástica com rede</span></figcaption></figure>
+          <figure class="hs-item w"><img src="img/girafa-parede.webp" alt="Girafa pintada na parede brincando com bola de basquete" width="900" height="600" loading="lazy"><figcaption><span>A Chica está em todo canto</span></figcaption></figure>
+          <div class="hs-intro"><span class="hs-count">12+</span><p>ambientes para cada idade. Venha conhecer pessoalmente antes de reservar.</p><a class="btn btn-sol" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20visita%20%C3%A0%20Casa%20Chica." target="_blank" rel="noopener">Agendar visita <span class="seta">→</span></a></div>
+        </div>
+        <div class="hs-bar" aria-hidden="true"><i></i></div>
       </div>
-      <ul class="lista">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Playground gigante com piscina de bolinhas</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Cantinho do faz de conta para os pequenos</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Air hockey, pebolim e videogame</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Xadrez gigante e campinho com grama sintética</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Bar e mesas para os adultos</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Decoração temática personalizada</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Buffet próprio</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Equipe de recreacionistas</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Banheiro acessível para cadeirantes</li>
+    </div>
+    <div class="wrap espaco-info">
+      <ul class="lista" data-rv>
+        <li>Playground gigante com piscina de bolinhas</li>
+        <li>Cantinho do faz de conta para os pequenos</li>
+        <li>Air hockey, pebolim e videogame</li>
+        <li>Xadrez gigante e campinho com grama sintética</li>
+        <li>Bar e mesas para os adultos</li>
+        <li>Decoração temática personalizada</li>
+        <li>Buffet próprio</li>
+        <li>Equipe de recreacionistas</li>
+        <li>Banheiro acessível para cadeirantes</li>
       </ul>
-      <div class="sec-cta">
-        <a class="btn btn-amarelo" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20visita%20%C3%A0%20Casa%20Chica." target="_blank" rel="noopener"><span class="gi" aria-hidden="true"></span>Agendar uma visita</a>
+      <div class="sec-cta" data-rv>
+        <a class="btn btn-noite mag" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20visita%20%C3%A0%20Casa%20Chica." target="_blank" rel="noopener">Agendar uma visita <span class="seta">→</span></a>
         <small>Venha conhecer a Casa Chica pessoalmente antes de reservar.</small>
       </div>
     </div>
   </section>
 
+  <!-- BUFFET -->
   <section class="buffet" id="buffet">
     <div class="wrap buffet-grid">
-      <figure class="buffet-mesa">
-        <img src="/img/buffet-mesa-640.webp" srcset="/img/buffet-mesa-640.webp 640w, /img/buffet-mesa-1200.webp 1200w" sizes="(max-width:960px) 92vw, 480px" alt="Mesa redonda de madeira posta com toalha xadrez, arranjo verde e número da mesa, com a girafa Chica pintada na parede ao fundo" width="640" height="853" loading="lazy">
-        <span class="buffet-tag">Mesa posta</span>
-        <figcaption><span class="gi" aria-hidden="true"></span><span><b>Mesas com toalha, arranjo e número</b>Os convidados encontram tudo arrumado quando chegam.</span></figcaption>
+      <figure class="mesa">
+        <div class="img-rv"><img src="img/buffet-mesa-640.webp" srcset="img/buffet-mesa-640.webp 640w, img/buffet-mesa-1200.webp 1200w" sizes="(max-width:960px) 92vw, 480px" alt="Mesa redonda de madeira posta com toalha xadrez, arranjo verde e número da mesa, com a girafa Chica pintada na parede ao fundo" width="640" height="853" loading="lazy"></div>
+        <span class="tag-mesa" data-rv="z" style="--d:.5s">Mesa posta</span>
+        <figcaption data-rv style="--d:.6s"><b>Mesas com toalha, arranjo e número</b>Os convidados encontram tudo arrumado quando chegam.</figcaption>
       </figure>
       <div>
-        <span class="eyebrow">Buffet próprio</span>
-        <h2>Comida gostosa e mesa bem posta</h2>
-        <p class="txt">Essas são as perguntas que mais recebemos, então aqui vai a resposta: a Casa Chica tem buffet próprio, preparado com capricho e servido durante a festa, e as mesas dos convidados ficam arrumadas com toalha, arranjo e plaquinha de número.</p>
+        <span class="eyebrow" data-rv><i>05</i>Buffet próprio</span>
+        <h2 class="h2"><span class="ln"><span>Comida gostosa</span></span><span class="ln"><span style="--d:.08s">e mesa <em>bem posta</em></span></span></h2>
+        <p class="txt" data-rv>Essas são as perguntas que mais recebemos, então aqui vai a resposta: a Casa Chica tem buffet próprio, preparado com capricho e servido durante a festa, e as mesas dos convidados ficam arrumadas com toalha, arranjo e plaquinha de número.</p>
         <div class="pratos">
-            <figure class="prato"><img src="/img/buffet-coalho-640.webp" alt="Finger foods na colher servidos pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Finger foods na colher</figcaption></figure>
-            <figure class="prato"><img src="/img/buffet-salada-640.webp" alt="Saladas individuais servidos pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Saladas individuais</figcaption></figure>
-            <figure class="prato"><img src="/img/buffet-docinhos-640.webp" alt="Docinhos variados servidos pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Docinhos variados</figcaption></figure>
-            <figure class="prato"><img src="/img/buffet-chocolate-640.webp" alt="Sobremesas servidos pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Sobremesas</figcaption></figure>
-            <figure class="prato"><img src="/img/buffet-colher-640.webp" alt="Petiscos caprichados servidos pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Petiscos caprichados</figcaption></figure>
-            <figure class="prato"><img src="/img/buffet-cafe-640.webp" alt="Cantinho do café e chá servido pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Cantinho do café e chá</figcaption></figure>
+          <figure class="prato" data-rv style="--d:0s"><img src="img/buffet-coalho-640.webp" alt="Finger foods na colher servidos pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Finger foods na colher</figcaption></figure>
+          <figure class="prato" data-rv style="--d:.06s"><img src="img/buffet-salada-640.webp" alt="Saladas individuais servidas pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Saladas individuais</figcaption></figure>
+          <figure class="prato" data-rv style="--d:.12s"><img src="img/buffet-docinhos-640.webp" alt="Docinhos variados servidos pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Docinhos variados</figcaption></figure>
+          <figure class="prato" data-rv style="--d:.18s"><img src="img/buffet-chocolate-640.webp" alt="Sobremesas servidas pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Sobremesas</figcaption></figure>
+          <figure class="prato" data-rv style="--d:.24s"><img src="img/buffet-colher-640.webp" alt="Petiscos caprichados servidos pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Petiscos caprichados</figcaption></figure>
+          <figure class="prato" data-rv style="--d:.3s"><img src="img/buffet-cafe-640.webp" alt="Cantinho do café e chá servido pelo buffet da Casa Chica" width="640" height="640" loading="lazy"><figcaption>Cantinho do café e chá</figcaption></figure>
         </div>
-        <ul class="buffet-lista">
-          <li><span class="gi" aria-hidden="true"></span>Buffet próprio, sem precisar contratar fora</li>
-          <li><span class="gi" aria-hidden="true"></span>Mesas com toalha e arranjo</li>
-          <li><span class="gi" aria-hidden="true"></span>Cantinho do café e chá para os adultos</li>
-          <li><span class="gi" aria-hidden="true"></span>Você pode trazer o bolo e os doces</li>
+        <ul class="buffet-lista" data-rv>
+          <li>Buffet próprio, sem precisar contratar fora</li>
+          <li>Mesas com toalha e arranjo</li>
+          <li>Cantinho do café e chá para os adultos</li>
+          <li>Você pode trazer o bolo e os doces</li>
         </ul>
-        <div class="buffet-acoes">
-          <a class="btn btn-laranja" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Gostaria%20de%20receber%20o%20card%C3%A1pio%20do%20buffet%20da%20Casa%20Chica." target="_blank" rel="noopener"><span class="gi" aria-hidden="true"></span>Pedir o cardápio</a>
-          <a class="btn btn-roxo" href="#monte"><span class="gi" aria-hidden="true"></span>Montar minha festa</a>
+        <div class="buffet-acoes" data-rv>
+          <a class="btn btn-noite mag" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Gostaria%20de%20receber%20o%20card%C3%A1pio%20do%20buffet%20da%20Casa%20Chica." target="_blank" rel="noopener">Pedir o cardápio <span class="seta">→</span></a>
+          <a class="btn btn-ghost mag" href="#monte">Montar minha festa</a>
         </div>
       </div>
     </div>
   </section>
 
+  <div class="marq dark" aria-hidden="true"><div class="marq-t" data-dir="-1"><span>bosque encantado</span><span>safari</span><span>confeitaria</span><span>dinossauros</span><span>fazendinha</span><span>arraiá</span><span>jardim delicado</span><span>girafinha chica</span></div></div>
+
+  <!-- DECORAÇÕES -->
   <section class="decor" id="decoracao">
-    <img class="rosto-peek" src="/img/chica-rosto.webp" alt="" aria-hidden="true" width="300" height="360" loading="lazy">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Festas de verdade</span>
-        <h2>Decorações que já fizeram a festa aqui</h2>
-        <p>Cada festa é única. Veja algumas decorações montadas na Casa Chica e toque em “Quero assim” para levar a ideia para o seu orçamento.</p>
+        <span class="eyebrow" data-rv><i>06</i>Festas de verdade</span>
+        <h2 class="h2"><span class="ln"><span>Decorações que</span></span><span class="ln"><span style="--d:.08s">já fizeram <em>a festa</em></span></span></h2>
+        <p data-rv>Cada festa é única. Veja algumas decorações montadas na Casa Chica e toque em “Quero assim” para levar a ideia para o seu orçamento.</p>
       </div>
       <div class="decor-grid">
-        <figure class="decor-item" data-full="/img/decor-bosque-1200.webp">
-          <img src="/img/decor-bosque-640.webp" srcset="/img/decor-bosque-640.webp 640w, /img/decor-bosque-1200.webp 1200w" sizes="(max-width:700px) 92vw, 380px" alt="Decoração de festa infantil tema bosque encantado montada na Casa Chica" width="640" height="599" loading="lazy">
-          <figcaption><b>Bosque encantado</b><button type="button" class="quero" data-tema="Bosque encantado"><span class="gi" aria-hidden="true"></span>Quero assim</button></figcaption>
-        </figure>
-        <figure class="decor-item" data-full="/img/decor-safari-1200.webp">
-          <img src="/img/decor-safari-640.webp" srcset="/img/decor-safari-640.webp 640w, /img/decor-safari-1200.webp 1200w" sizes="(max-width:700px) 92vw, 380px" alt="Decoração de festa infantil tema safari montada na Casa Chica" width="640" height="572" loading="lazy">
-          <figcaption><b>Safari</b><button type="button" class="quero" data-tema="Safari"><span class="gi" aria-hidden="true"></span>Quero assim</button></figcaption>
-        </figure>
-        <figure class="decor-item" data-full="/img/decor-confeitaria-1200.webp">
-          <img src="/img/decor-confeitaria-640.webp" srcset="/img/decor-confeitaria-640.webp 640w, /img/decor-confeitaria-1200.webp 1200w" sizes="(max-width:700px) 92vw, 380px" alt="Decoração de festa infantil tema confeitaria montada na Casa Chica" width="640" height="656" loading="lazy">
-          <figcaption><b>Confeitaria</b><button type="button" class="quero" data-tema="Confeitaria"><span class="gi" aria-hidden="true"></span>Quero assim</button></figcaption>
-        </figure>
-        <figure class="decor-item" data-full="/img/decor-rosa-1200.webp">
-          <img src="/img/decor-rosa-640.webp" srcset="/img/decor-rosa-640.webp 640w, /img/decor-rosa-1200.webp 1200w" sizes="(max-width:700px) 92vw, 380px" alt="Decoração de festa infantil tema jardim delicado montada na Casa Chica" width="640" height="424" loading="lazy">
-          <figcaption><b>Jardim delicado</b><button type="button" class="quero" data-tema="Jardim encantado"><span class="gi" aria-hidden="true"></span>Quero assim</button></figcaption>
-        </figure>
-        <figure class="decor-item" data-full="/img/decor-dinos-1200.webp">
-          <img src="/img/decor-dinos-640.webp" srcset="/img/decor-dinos-640.webp 640w, /img/decor-dinos-1200.webp 1200w" sizes="(max-width:700px) 92vw, 380px" alt="Decoração de festa infantil tema dinossauros montada na Casa Chica" width="640" height="360" loading="lazy">
-          <figcaption><b>Dinossauros</b><button type="button" class="quero" data-tema="Dinossauros"><span class="gi" aria-hidden="true"></span>Quero assim</button></figcaption>
-        </figure>
-        <figure class="decor-item" data-full="/img/decor-fazendinha-1200.webp">
-          <img src="/img/decor-fazendinha-640.webp" srcset="/img/decor-fazendinha-640.webp 640w, /img/decor-fazendinha-1200.webp 1200w" sizes="(max-width:700px) 92vw, 380px" alt="Decoração de festa infantil tema fazendinha montada na Casa Chica" width="640" height="518" loading="lazy">
-          <figcaption><b>Fazendinha</b><button type="button" class="quero" data-tema="Fazendinha"><span class="gi" aria-hidden="true"></span>Quero assim</button></figcaption>
-        </figure>
-        <figure class="decor-item" data-full="/img/decor-arraia-1200.webp">
-          <img src="/img/decor-arraia-640.webp" srcset="/img/decor-arraia-640.webp 640w, /img/decor-arraia-1200.webp 1200w" sizes="(max-width:700px) 92vw, 380px" alt="Decoração de festa infantil tema arraiá montada na Casa Chica" width="640" height="480" loading="lazy">
-          <figcaption><b>Arraiá</b><button type="button" class="quero" data-tema="Festa junina"><span class="gi" aria-hidden="true"></span>Quero assim</button></figcaption>
-        </figure>
-        <figure class="decor-item" data-full="/img/decor-dinos-baby-1200.webp">
-          <img src="/img/decor-dinos-baby-640.webp" srcset="/img/decor-dinos-baby-640.webp 640w, /img/decor-dinos-baby-1200.webp 1200w" sizes="(max-width:700px) 92vw, 380px" alt="Decoração de festa infantil tema dinos baby montada na Casa Chica" width="640" height="456" loading="lazy">
-          <figcaption><b>Dinos baby</b><button type="button" class="quero" data-tema="Dinossauros"><span class="gi" aria-hidden="true"></span>Quero assim</button></figcaption>
-        </figure>
-        <figure class="decor-item" data-full="/img/decor-fazendinha-2-1200.webp">
-          <img src="/img/decor-fazendinha-2-640.webp" srcset="/img/decor-fazendinha-2-640.webp 640w, /img/decor-fazendinha-2-1200.webp 1200w" sizes="(max-width:700px) 92vw, 380px" alt="Decoração de festa infantil tema fazendinha colorida montada na Casa Chica" width="640" height="360" loading="lazy">
-          <figcaption><b>Fazendinha colorida</b><button type="button" class="quero" data-tema="Fazendinha"><span class="gi" aria-hidden="true"></span>Quero assim</button></figcaption>
-        </figure>
+        <figure class="decor-item" data-rv data-full="img/decor-bosque-1200.webp"><img src="img/decor-bosque-640.webp" srcset="img/decor-bosque-640.webp 640w, img/decor-bosque-1200.webp 1200w" sizes="(max-width:700px) 92vw, 420px" alt="Decoração de festa infantil tema bosque encantado montada na Casa Chica" width="640" height="599" loading="lazy"><figcaption><b>Bosque encantado</b><button type="button" class="quero" data-tema="Bosque encantado">Quero assim</button></figcaption></figure>
+        <figure class="decor-item" data-rv data-full="img/decor-safari-1200.webp"><img src="img/decor-safari-640.webp" srcset="img/decor-safari-640.webp 640w, img/decor-safari-1200.webp 1200w" sizes="(max-width:700px) 92vw, 420px" alt="Decoração de festa infantil tema safari montada na Casa Chica" width="640" height="572" loading="lazy"><figcaption><b>Safari</b><button type="button" class="quero" data-tema="Safari">Quero assim</button></figcaption></figure>
+        <figure class="decor-item" data-rv data-full="img/decor-confeitaria-1200.webp"><img src="img/decor-confeitaria-640.webp" srcset="img/decor-confeitaria-640.webp 640w, img/decor-confeitaria-1200.webp 1200w" sizes="(max-width:700px) 92vw, 420px" alt="Decoração de festa infantil tema confeitaria montada na Casa Chica" width="640" height="656" loading="lazy"><figcaption><b>Confeitaria</b><button type="button" class="quero" data-tema="Confeitaria">Quero assim</button></figcaption></figure>
+        <figure class="decor-item" data-rv data-full="img/decor-rosa-1200.webp"><img src="img/decor-rosa-640.webp" srcset="img/decor-rosa-640.webp 640w, img/decor-rosa-1200.webp 1200w" sizes="(max-width:700px) 92vw, 420px" alt="Decoração de festa infantil tema jardim delicado montada na Casa Chica" width="640" height="424" loading="lazy"><figcaption><b>Jardim delicado</b><button type="button" class="quero" data-tema="Jardim encantado">Quero assim</button></figcaption></figure>
+        <figure class="decor-item" data-rv data-full="img/decor-dinos-1200.webp"><img src="img/decor-dinos-640.webp" srcset="img/decor-dinos-640.webp 640w, img/decor-dinos-1200.webp 1200w" sizes="(max-width:700px) 92vw, 420px" alt="Decoração de festa infantil tema dinossauros montada na Casa Chica" width="640" height="360" loading="lazy"><figcaption><b>Dinossauros</b><button type="button" class="quero" data-tema="Dinossauros">Quero assim</button></figcaption></figure>
+        <figure class="decor-item" data-rv data-full="img/decor-fazendinha-1200.webp"><img src="img/decor-fazendinha-640.webp" srcset="img/decor-fazendinha-640.webp 640w, img/decor-fazendinha-1200.webp 1200w" sizes="(max-width:700px) 92vw, 420px" alt="Decoração de festa infantil tema fazendinha montada na Casa Chica" width="640" height="518" loading="lazy"><figcaption><b>Fazendinha</b><button type="button" class="quero" data-tema="Fazendinha">Quero assim</button></figcaption></figure>
+        <figure class="decor-item" data-rv data-full="img/decor-arraia-1200.webp"><img src="img/decor-arraia-640.webp" srcset="img/decor-arraia-640.webp 640w, img/decor-arraia-1200.webp 1200w" sizes="(max-width:700px) 92vw, 420px" alt="Decoração de festa infantil tema arraiá montada na Casa Chica" width="640" height="480" loading="lazy"><figcaption><b>Arraiá</b><button type="button" class="quero" data-tema="Festa junina">Quero assim</button></figcaption></figure>
+        <figure class="decor-item" data-rv data-full="img/decor-dinos-baby-1200.webp"><img src="img/decor-dinos-baby-640.webp" srcset="img/decor-dinos-baby-640.webp 640w, img/decor-dinos-baby-1200.webp 1200w" sizes="(max-width:700px) 92vw, 420px" alt="Decoração de festa infantil tema dinos baby montada na Casa Chica" width="640" height="456" loading="lazy"><figcaption><b>Dinos baby</b><button type="button" class="quero" data-tema="Dinossauros">Quero assim</button></figcaption></figure>
+        <figure class="decor-item" data-rv data-full="img/decor-fazendinha-2-1200.webp"><img src="img/decor-fazendinha-2-640.webp" srcset="img/decor-fazendinha-2-640.webp 640w, img/decor-fazendinha-2-1200.webp 1200w" sizes="(max-width:700px) 92vw, 420px" alt="Decoração de festa infantil tema fazendinha colorida montada na Casa Chica" width="640" height="360" loading="lazy"><figcaption><b>Fazendinha colorida</b><button type="button" class="quero" data-tema="Fazendinha">Quero assim</button></figcaption></figure>
       </div>
       <p class="decor-nota">Os nomes das crianças foram desfocados para preservar a privacidade das famílias.</p>
       <div class="decor-cta">
-        <a class="btn btn-amarelo" href="#monte"><span class="gi" aria-hidden="true"></span>Montar minha festa</a>
+        <a class="btn btn-roxo mag" href="#monte">Montar minha festa <span class="seta">→</span></a>
         <a class="btn btn-ghost" href="https://www.instagram.com/casachica.festas/" target="_blank" rel="noopener">Ver mais no Instagram</a>
       </div>
     </div>
   </section>
   <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button type="button" aria-label="Fechar">×</button><figure style="margin:0"><img alt=""><p></p></figure></div>
 
+  <!-- TEMAS -->
   <section class="temas" id="temas">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Inspiração</span>
-        <h2>Escolha o tema do coração</h2>
-        <p>Alguns temas que combinam com a casa. A decoração é personalizada: toque em um tema e ele já vai para o seu orçamento, ou conte a sua ideia.</p>
+        <span class="eyebrow" data-rv><i>07</i>Inspiração</span>
+        <h2 class="h2"><span class="ln"><span>Escolha o tema</span></span><span class="ln"><span style="--d:.08s">do <em>coração</em></span></span></h2>
+        <p data-rv>Alguns temas que combinam com a casa. A decoração é personalizada: toque em um tema e ele já vai para o seu orçamento, ou conte a sua ideia.</p>
       </div>
-      <div class="temas-grid">
-        <button type="button" class="tema" data-tema="Girafinha Chica" style="--c:#FEC22C"><span class="tema-cor" aria-hidden="true"></span><b>Girafinha Chica</b><small>Delicado</small><span class="tema-cta">Quero esse tema →</span></button>
-        <button type="button" class="tema" data-tema="Safari" style="--c:#F37435"><span class="tema-cor" aria-hidden="true"></span><b>Safari</b><small>Aventura</small><span class="tema-cta">Quero esse tema →</span></button>
-        <button type="button" class="tema" data-tema="Dinossauros" style="--c:#7BC67E"><span class="tema-cor" aria-hidden="true"></span><b>Dinossauros</b><small>Aventura</small><span class="tema-cta">Quero esse tema →</span></button>
-        <button type="button" class="tema" data-tema="Fundo do mar" style="--c:#2FB8C6"><span class="tema-cor" aria-hidden="true"></span><b>Fundo do mar</b><small>Aventura</small><span class="tema-cta">Quero esse tema →</span></button>
-        <button type="button" class="tema" data-tema="Futebol" style="--c:#3FA34D"><span class="tema-cor" aria-hidden="true"></span><b>Futebol</b><small>Esportes</small><span class="tema-cta">Quero esse tema →</span></button>
-        <button type="button" class="tema" data-tema="Astronauta" style="--c:#5B6CD9"><span class="tema-cor" aria-hidden="true"></span><b>Astronauta</b><small>Aventura</small><span class="tema-cta">Quero esse tema →</span></button>
-        <button type="button" class="tema" data-tema="Bailarina" style="--c:#F4A6C6"><span class="tema-cor" aria-hidden="true"></span><b>Bailarina</b><small>Delicado</small><span class="tema-cta">Quero esse tema →</span></button>
-        <button type="button" class="tema" data-tema="Circo" style="--c:#E5484D"><span class="tema-cor" aria-hidden="true"></span><b>Circo</b><small>Divertido</small><span class="tema-cta">Quero esse tema →</span></button>
-        <button type="button" class="tema" data-tema="Jardim encantado" style="--c:#9BCB6B"><span class="tema-cor" aria-hidden="true"></span><b>Jardim encantado</b><small>Delicado</small><span class="tema-cta">Quero esse tema →</span></button>
-        <button type="button" class="tema" data-tema="Unicórnio" style="--c:#B98AE0"><span class="tema-cor" aria-hidden="true"></span><b>Unicórnio</b><small>Delicado</small><span class="tema-cta">Quero esse tema →</span></button>
-        <button type="button" class="tema" data-tema="Arco-íris" style="--c:#FF9F43"><span class="tema-cor" aria-hidden="true"></span><b>Arco-íris</b><small>Divertido</small><span class="tema-cta">Quero esse tema →</span></button>
-        <button type="button" class="tema" data-tema="Fazendinha" style="--c:#C98B4F"><span class="tema-cor" aria-hidden="true"></span><b>Fazendinha</b><small>Divertido</small><span class="tema-cta">Quero esse tema →</span></button>
+      <div class="temas-grid" data-rv>
+        <button type="button" class="tema" data-tema="Girafinha Chica" style="--c:#FFCF01"><span class="tema-cor" aria-hidden="true"></span>Girafinha Chica <small>delicado</small></button>
+        <button type="button" class="tema" data-tema="Safari" style="--c:#F36F21"><span class="tema-cor" aria-hidden="true"></span>Safari <small>aventura</small></button>
+        <button type="button" class="tema" data-tema="Dinossauros" style="--c:#83C44C"><span class="tema-cor" aria-hidden="true"></span>Dinossauros <small>aventura</small></button>
+        <button type="button" class="tema" data-tema="Fundo do mar" style="--c:#28ADD6"><span class="tema-cor" aria-hidden="true"></span>Fundo do mar <small>aventura</small></button>
+        <button type="button" class="tema" data-tema="Futebol" style="--c:#5FB86A"><span class="tema-cor" aria-hidden="true"></span>Futebol <small>esportes</small></button>
+        <button type="button" class="tema" data-tema="Astronauta" style="--c:#8FA0F0"><span class="tema-cor" aria-hidden="true"></span>Astronauta <small>aventura</small></button>
+        <button type="button" class="tema" data-tema="Bailarina" style="--c:#F7C9DD"><span class="tema-cor" aria-hidden="true"></span>Bailarina <small>delicado</small></button>
+        <button type="button" class="tema" data-tema="Circo" style="--c:#FF8A80"><span class="tema-cor" aria-hidden="true"></span>Circo <small>divertido</small></button>
+        <button type="button" class="tema" data-tema="Jardim encantado" style="--c:#BFE3A0"><span class="tema-cor" aria-hidden="true"></span>Jardim encantado <small>delicado</small></button>
+        <button type="button" class="tema" data-tema="Unicórnio" style="--c:#D9B8F0"><span class="tema-cor" aria-hidden="true"></span>Unicórnio <small>delicado</small></button>
+        <button type="button" class="tema" data-tema="Arco-íris" style="--c:#FFB868"><span class="tema-cor" aria-hidden="true"></span>Arco-íris <small>divertido</small></button>
+        <button type="button" class="tema" data-tema="Fazendinha" style="--c:#E0B48A"><span class="tema-cor" aria-hidden="true"></span>Fazendinha <small>divertido</small></button>
       </div>
     </div>
   </section>
 
+  <div class="manchas-band" aria-hidden="true"></div>
+
+  <!-- INCLUSIVA -->
   <section class="inclusiva" id="inclusiva">
-    <div class="wrap inc-grid">
-      <div class="inc-box">
-        <span class="eyebrow">Nosso jeito de receber</span>
-        <h2>A casa de festas mais inclusiva da região</h2>
-        <p>Festa boa é festa em que todo mundo se sente em casa. A Casa Chica foi desenhada para acolher crianças de idades, ritmos e jeitos de brincar diferentes, com espaço amplo, circulação livre, banheiro acessível para cadeirantes e recreacionistas que ajudam a incluir todo mundo nas brincadeiras.</p>
-        <p class="inc-aviso"><b>Tem algum convidado com autismo, mobilidade reduzida, alergia ou restrição alimentar?</b> Marque no <a href="#monte">Monte sua festa</a> e a nossa equipe combina com você como deixar a festa confortável para ele.</p>
-        <p>Recebemos famílias de Novo Hamburgo, São Leopoldo, Campo Bom, Estância Velha, Sapiranga, Dois Irmãos e de todo o Vale do Sinos.</p>
+    <div class="wrap two">
+      <div>
+        <span class="eyebrow" data-rv><i>08</i>Nosso jeito de receber</span>
+        <h2 class="h2"><span class="ln"><span>A casa mais</span></span><span class="ln"><span style="--d:.08s"><em>inclusiva</em> da região</span></span></h2>
+        <p data-rv>Festa boa é festa em que todo mundo se sente em casa. A Casa Chica foi desenhada para acolher crianças de idades, ritmos e jeitos de brincar diferentes, com espaço amplo, circulação livre, banheiro acessível para cadeirantes e recreacionistas que ajudam a incluir todo mundo nas brincadeiras.</p>
+        <p class="inc-aviso" data-rv><b>Tem algum convidado com autismo, mobilidade reduzida, alergia ou restrição alimentar?</b> Marque no <a href="#monte">Monte sua festa</a> e a nossa equipe combina com você como deixar a festa confortável para ele.</p>
+        <p data-rv>Recebemos famílias de Novo Hamburgo, São Leopoldo, Campo Bom, Estância Velha, Sapiranga, Dois Irmãos e de todo o Vale do Sinos.</p>
       </div>
       <div class="idades" aria-label="Diversão para cada idade">
-        <div class="idade"><b aria-hidden="true">1</b><div><h3>Os pequenos</h3><p>Brinquedos adequados e seguros, e o cantinho do faz de conta.</p></div></div>
-        <div class="idade"><b aria-hidden="true">2</b><div><h3>Os maiores</h3><p>Playground gigante, air hockey, videogame, xadrez gigante e campinho.</p></div></div>
-        <div class="idade"><b aria-hidden="true">3</b><div><h3>Os adultos</h3><p>Mesas pertinho da diversão e bar, para acompanhar e aproveitar a festa.</p></div></div>
+        <div class="idade" data-rv="r"><b aria-hidden="true">1</b><div><h3>Os pequenos</h3><p>Brinquedos adequados e seguros, e o cantinho do faz de conta.</p></div></div>
+        <div class="idade" data-rv="r" style="--d:.1s"><b aria-hidden="true">2</b><div><h3>Os maiores</h3><p>Playground gigante, air hockey, videogame, xadrez gigante e campinho.</p></div></div>
+        <div class="idade" data-rv="r" style="--d:.2s"><b aria-hidden="true">3</b><div><h3>Os adultos</h3><p>Mesas pertinho da diversão e bar, para acompanhar e aproveitar a festa.</p></div></div>
       </div>
     </div>
   </section>
 
+  <!-- AVALIAÇÕES -->
   <section class="avaliacoes" id="avaliacoes">
     <div class="wrap">
       <div class="aval-topo">
         <div>
-          <span class="eyebrow">Quem já comemorou</span>
-          <h2>Nota 4,9 no Google</h2>
-          <p>34 avaliações de famílias que celebraram na Casa Chica.</p>
+          <span class="eyebrow" data-rv><i>09</i>Quem já comemorou</span>
+          <div class="nota" data-rv><b><span data-count="4.9" data-dec="1">4,9</span></b><span><span class="estrelas" aria-hidden="true">★★★★★</span>no Google<br>34 avaliações</span></div>
+          <h2 class="sr">Nota 4,9 no Google, 34 avaliações de famílias que celebraram na Casa Chica</h2>
         </div>
-        <a class="btn btn-laranja" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Chica%20Festas%20Novo%20Hamburgo" target="_blank" rel="noopener"><span class="gi" aria-hidden="true"></span>Ver todas as avaliações</a>
+        <a class="btn btn-fogo mag" data-rv href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Chica%20Festas%20Novo%20Hamburgo" target="_blank" rel="noopener">Ver todas as avaliações <span class="seta">→</span></a>
       </div>
       <div class="aval-grid">
-        <figure class="aval"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“Conta com uma variedade incrível de brinquedos novos, limpos e seguros. As crianças se divertiram do início ao fim (e os adultos também)!”</blockquote><figcaption>Larissa · avaliação no Google</figcaption></figure>
-        <figure class="aval"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“Fizemos o 1 aninho do nosso filho na Casa Chica e a experiência foi maravilhosa! O espaço é lindo, os brinquedos atendem crianças de todas as idades.”</blockquote><figcaption>Patrícia · avaliação no Google</figcaption></figure>
-        <figure class="aval"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“A melhor, comida excelente, tudo com muito capricho! E os brinquedos são demais, para todas as idades, inclusive para nós ‘crianças grandes’.”</blockquote><figcaption>Caroline · avaliação no Google</figcaption></figure>
+        <figure class="aval" data-rv><span class="q" aria-hidden="true">“</span><blockquote>Conta com uma variedade incrível de brinquedos novos, limpos e seguros. As crianças se divertiram do início ao fim (e os adultos também)!</blockquote><figcaption>Larissa · ★★★★★ no Google</figcaption></figure>
+        <figure class="aval" data-rv style="--d:.1s"><span class="q" aria-hidden="true">“</span><blockquote>Fizemos o 1 aninho do nosso filho na Casa Chica e a experiência foi maravilhosa! O espaço é lindo, os brinquedos atendem crianças de todas as idades.</blockquote><figcaption>Patrícia · ★★★★★ no Google</figcaption></figure>
+        <figure class="aval" data-rv style="--d:.2s"><span class="q" aria-hidden="true">“</span><blockquote>A melhor, comida excelente, tudo com muito capricho! E os brinquedos são demais, para todas as idades, inclusive para nós ‘crianças grandes’.</blockquote><figcaption>Caroline · ★★★★★ no Google</figcaption></figure>
       </div>
     </div>
   </section>
 
+  <!-- MONTE SUA FESTA -->
   <section class="monte" id="monte">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Orçamento em 1 minuto</span>
-        <h2>Monte sua festa</h2>
-        <p>Conte como você imagina o dia. A mensagem fica pronta para enviar no WhatsApp e a nossa equipe responde com uma proposta personalizada.</p>
+        <span class="eyebrow" data-rv><i>10</i>Orçamento em 1 minuto</span>
+        <h2 class="h2"><span class="ln"><span>Monte sua</span></span><span class="ln"><span style="--d:.08s"><em>festa</em></span></span></h2>
+        <p data-rv>Conte como você imagina o dia. A mensagem fica pronta para enviar no WhatsApp e a nossa equipe responde com uma proposta personalizada.</p>
       </div>
       <div class="monte-grid">
-        <form class="monte-form" id="montador" novalidate>
+        <form class="monte-form" id="montador" novalidate data-rv>
           <div class="campo-2">
             <label class="campo"><span>Tipo de festa</span><select id="f-tipo"><option>Aniversário infantil</option><option>Chá de bebê</option><option>Chá revelação</option><option>Formatura ou confraternização</option><option>Evento corporativo</option><option>Outra celebração</option></select></label>
             <label class="campo"><span>Seu nome</span><input id="f-resp" type="text" autocomplete="name" placeholder="Como podemos te chamar?"></label>
@@ -847,10 +968,10 @@
           </fieldset>
           <label class="campo"><span>Algo mais que a gente precisa saber? <small>(opcional)</small></span><textarea id="f-obs" rows="3" placeholder="Horário preferido, ideias, dúvidas..."></textarea></label>
         </form>
-        <aside class="resumo" aria-live="polite">
+        <aside class="resumo" aria-live="polite" data-rv style="--d:.15s">
           <h3>Sua festa</h3>
           <dl id="resumo-lista"></dl>
-          <a class="btn btn-wpp" id="enviar-wpp" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20a%20minha%20festa%20na%20Casa%20Chica." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.9-5.2c-.4-.7-.7-1.5-.7-2.2 0-.7.4-1.3.7-1.6.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.5.9 1.1 1.6 1.9 2.1.3.2.5.2.7 0l.6-.7c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.3.1.2.1.7-.1 1.1Z"/></svg> Enviar no WhatsApp</a>
+          <a class="btn btn-wpp" id="enviar-wpp" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20a%20minha%20festa%20na%20Casa%20Chica." target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Enviar no WhatsApp</a>
           <p class="resumo-nota">Abre o WhatsApp com a mensagem pronta. Você revisa antes de enviar.</p>
           <ol class="mini-passos"><li>Envie a mensagem</li><li>Receba a proposta personalizada</li><li>Confirme a data e celebre</li></ol>
         </aside>
@@ -858,104 +979,57 @@
     </div>
   </section>
 
+  <!-- FAQ -->
   <section class="faq" id="duvidas">
     <div class="wrap faq-grid">
       <div>
-        <span class="eyebrow">Dúvidas frequentes</span>
-        <h2>Antes de reservar</h2>
-        <p class="intro">Não achou o que procurava? Chame no WhatsApp que a gente responde rapidinho.</p>
-        <a class="btn btn-laranja" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20Casa%20Chica." target="_blank" rel="noopener"><span class="gi" aria-hidden="true"></span>Tirar uma dúvida</a>
+        <span class="eyebrow" data-rv><i>11</i>Dúvidas frequentes</span>
+        <h2 class="h2"><span class="ln"><span>Antes de</span></span><span class="ln"><span style="--d:.08s"><em>reservar</em></span></span></h2>
+        <p data-rv>Não achou o que procurava? Chame no WhatsApp que a gente responde rapidinho.</p>
+        <a class="btn btn-fogo mag" data-rv href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20Casa%20Chica." target="_blank" rel="noopener">Tirar uma dúvida <span class="seta">→</span></a>
       </div>
-      <div>
-        <details open>
-          <summary>Quais tipos de festa posso fazer na Casa Chica?</summary>
-          <p>Aniversários infantis, chá de bebê, chá revelação, formaturas e confraternizações da educação infantil, festas temáticas e eventos corporativos.</p>
-        </details>
-        <details>
-          <summary>O espaço atende crianças de idades diferentes?</summary>
-          <p>Sim. A Casa Chica tem mais de 290 m² e ambientes pensados para cada faixa etária: brinquedos adequados e seguros para os menores, jogos e desafios para os maiores e mesas para os adultos acompanharem de perto.</p>
-        </details>
-        <details>
-          <summary>Como faço para saber valores e disponibilidade?</summary>
-          <p>O orçamento é personalizado, porque cada festa tem um formato. Chame no WhatsApp com a data desejada e a quantidade estimada de convidados que a gente monta a proposta.</p>
-        </details>
-        <details>
-          <summary>Quanto tempo dura a festa e quantos convidados cabem?</summary>
-          <p>A festa padrão dura 4 horas, e a Casa Chica recebe até 100 convidados em mais de 290 m².</p>
-        </details>
-        <details>
-          <summary>A Casa Chica tem buffet e recreação?</summary>
-          <p>Sim. Temos buffet próprio e equipe de recreacionistas, para os adultos aproveitarem enquanto as crianças brincam com segurança. Os detalhes do cardápio vêm no orçamento.</p>
-        </details>
-        <details>
-          <summary>As mesas dos convidados têm toalha?</summary>
-          <p>Sim. As mesas ficam arrumadas com toalha, arranjo e plaquinha de número, como na foto da seção Buffet. Se quiser outra cor de toalha para combinar com o tema, é só falar no orçamento.</p>
-        </details>
-        <details>
-          <summary>O que é servido no buffet?</summary>
-          <p>O buffet é nosso e inclui finger foods, saladas, docinhos, sobremesas e cantinho do café e chá. Peça o cardápio completo pelo WhatsApp e montamos as opções com você.</p>
-        </details>
-        <details>
-          <summary>Posso levar o bolo e os doces?</summary>
-          <p>Pode, sim. O bolo e os doces personalizados podem ser levados pela família.</p>
-        </details>
-        <details>
-          <summary>Como funciona a reserva da data?</summary>
-          <p>Primeiro você recebe o orçamento personalizado. Com a proposta aprovada, a equipe explica as condições para confirmar e garantir a sua data. Fins de semana costumam ser os mais procurados, então vale consultar com antecedência.</p>
-        </details>
-        <details>
-          <summary>Vocês atendem crianças com necessidades específicas?</summary>
-          <p>Sim, a inclusão é parte do nosso jeito de receber. Conte no orçamento se algum convidado tem autismo, mobilidade reduzida, alergia ou restrição alimentar, e a equipe combina com você os cuidados para a festa.</p>
-        </details>
-        <details>
-          <summary>Posso visitar o espaço antes de reservar?</summary>
-          <p>Pode, sim. É só <a href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20visita%20%C3%A0%20Casa%20Chica." target="_blank" rel="noopener">agendar um horário pelo WhatsApp</a>.</p>
-        </details>
-        <details>
-          <summary>Onde fica a Casa Chica?</summary>
-          <p>Na Av. Nações Unidas, 3066, bairro Pátria Nova, em Novo Hamburgo/RS (CEP 93320-144). <a href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Chica%20Festas%20Novo%20Hamburgo" target="_blank" rel="noopener">Abrir no Google Maps</a>.</p>
-        </details>
+      <div data-rv>
+        <details open><summary>Quais tipos de festa posso fazer na Casa Chica?</summary><div class="resp"><p>Aniversários infantis, chá de bebê, chá revelação, formaturas e confraternizações da educação infantil, festas temáticas e eventos corporativos.</p></div></details>
+        <details><summary>O espaço atende crianças de idades diferentes?</summary><div class="resp"><p>Sim. A Casa Chica tem mais de 290 m² e ambientes pensados para cada faixa etária: brinquedos adequados e seguros para os menores, jogos e desafios para os maiores e mesas para os adultos acompanharem de perto.</p></div></details>
+        <details><summary>Como faço para saber valores e disponibilidade?</summary><div class="resp"><p>O orçamento é personalizado, porque cada festa tem um formato. Chame no WhatsApp com a data desejada e a quantidade estimada de convidados que a gente monta a proposta.</p></div></details>
+        <details><summary>Quanto tempo dura a festa e quantos convidados cabem?</summary><div class="resp"><p>A festa padrão dura 4 horas, e a Casa Chica recebe até 100 convidados em mais de 290 m².</p></div></details>
+        <details><summary>A Casa Chica tem buffet e recreação?</summary><div class="resp"><p>Sim. Temos buffet próprio e equipe de recreacionistas, para os adultos aproveitarem enquanto as crianças brincam com segurança. Os detalhes do cardápio vêm no orçamento.</p></div></details>
+        <details><summary>As mesas dos convidados têm toalha?</summary><div class="resp"><p>Sim. As mesas ficam arrumadas com toalha, arranjo e plaquinha de número, como na foto da seção Buffet. Se quiser outra cor de toalha para combinar com o tema, é só falar no orçamento.</p></div></details>
+        <details><summary>O que é servido no buffet?</summary><div class="resp"><p>O buffet é nosso e inclui finger foods, saladas, docinhos, sobremesas e cantinho do café e chá. Peça o cardápio completo pelo WhatsApp e montamos as opções com você.</p></div></details>
+        <details><summary>Posso levar o bolo e os doces?</summary><div class="resp"><p>Pode, sim. O bolo e os doces personalizados podem ser levados pela família.</p></div></details>
+        <details><summary>Como funciona a reserva da data?</summary><div class="resp"><p>Primeiro você recebe o orçamento personalizado. Com a proposta aprovada, a equipe explica as condições para confirmar e garantir a sua data. Fins de semana costumam ser os mais procurados, então vale consultar com antecedência.</p></div></details>
+        <details><summary>Vocês atendem crianças com necessidades específicas?</summary><div class="resp"><p>Sim, a inclusão é parte do nosso jeito de receber. Conte no orçamento se algum convidado tem autismo, mobilidade reduzida, alergia ou restrição alimentar, e a equipe combina com você os cuidados para a festa.</p></div></details>
+        <details><summary>Posso visitar o espaço antes de reservar?</summary><div class="resp"><p>Pode, sim. É só <a href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20visita%20%C3%A0%20Casa%20Chica." target="_blank" rel="noopener">agendar um horário pelo WhatsApp</a>.</p></div></details>
+        <details><summary>Onde fica a Casa Chica?</summary><div class="resp"><p>Na Av. Nações Unidas, 3066, bairro Pátria Nova, em Novo Hamburgo/RS (CEP 93320-144). <a href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20Chica%20Festas%20Novo%20Hamburgo" target="_blank" rel="noopener">Abrir no Google Maps</a>.</p></div></details>
       </div>
     </div>
   </section>
 
+  <!-- CONTATO: cartão final, como nos teasers -->
   <section class="contato" id="contato">
-    <div class="wrap contato-grid">
+    <div class="wrap cartao">
       <div>
-        <span class="eyebrow">Vem comigo!</span>
-        <h2>Solicite seu orçamento</h2>
-        <p>Conte a data, o tipo de celebração e quantas pessoas você quer reunir. A gente responde com uma proposta feita para o seu momento.</p>
-        <div class="contato-actions">
-          <a class="btn btn-wpp" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20a%20minha%20festa%20na%20Casa%20Chica." target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.9-5.2c-.4-.7-.7-1.5-.7-2.2 0-.7.4-1.3.7-1.6.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.5.9 1.1 1.6 1.9 2.1.3.2.5.2.7 0l.6-.7c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.3.1.2.1.7-.1 1.1Z"/></svg>
-            Chamar no WhatsApp
-          </a>
-          <a class="btn btn-ghost js-ligar" href="tel:+5551993593304" aria-label="Ligar para a Casa Chica: (51) 99359-3304"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>Ligar: (51) 99359-3304</a>
+        <img class="logo-g" src="img/logo-branco-h.webp" alt="Casa Chica" width="900" height="207" loading="lazy" data-rv>
+        <h2><span class="ln"><span>Venha nos</span></span><span class="ln"><span style="--d:.08s">conhecer</span></span></h2>
+        <p data-rv>Conte a data, o tipo de celebração e quantas pessoas você quer reunir. A gente responde com uma proposta feita para o seu momento.</p>
+        <div class="contato-acoes" data-rv>
+          <a class="btn btn-wpp mag" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20a%20minha%20festa%20na%20Casa%20Chica." target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Chamar no WhatsApp</a>
+          <a class="btn btn-ghost js-ligar mag" href="tel:+5551993593304" aria-label="Ligar para a Casa Chica: (51) 99359-3304"><svg style="fill:none;stroke:currentColor;stroke-width:2"><use href="#i-tel"/></svg>Ligar: (51) 99359-3304</a>
           <p class="ligar-aviso" id="ligar-aviso" role="status" hidden></p>
         </div>
-        <ul class="info">
-          <li>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
-            <div><b>Endereço</b><span>Av. Nações Unidas, 3066, Pátria Nova<br>Novo Hamburgo/RS, CEP 93320-144</span><br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Casa%20Chica%20Festas%2C%20Av.%20Na%C3%A7%C3%B5es%20Unidas%2C%203066%2C%20Novo%20Hamburgo%20-%20RS" target="_blank" rel="noopener">Como chegar</a></div>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
-            <div><b>Telefone e WhatsApp</b><a class="js-ligar" href="tel:+5551993593304">(51) 99359-3304</a></div>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
-            <div><b>Instagram</b><a href="https://www.instagram.com/casachica.festas" target="_blank" rel="noopener">@casachica.festas</a></div>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
-            <div><b>Atendimento</b><span>Visitas com horário agendado pelo WhatsApp</span></div>
-          </li>
+        <ul class="info" data-rv>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><b>Endereço</b><span>Av. Nações Unidas, 3066, Pátria Nova<br>Novo Hamburgo/RS, CEP 93320-144</span><br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Casa%20Chica%20Festas%2C%20Av.%20Na%C3%A7%C3%B5es%20Unidas%2C%203066%2C%20Novo%20Hamburgo%20-%20RS" target="_blank" rel="noopener">Como chegar</a></div></li>
+          <li><svg aria-hidden="true"><use href="#i-tel"/></svg><div><b>Telefone e WhatsApp</b><a class="js-ligar" href="tel:+5551993593304">(51) 99359-3304</a></div></li>
+          <li><svg aria-hidden="true"><use href="#i-ig"/></svg><div><b>Instagram</b><a href="https://www.instagram.com/casachica.festas" target="_blank" rel="noopener">@casachica.festas</a></div></li>
+          <li><svg aria-hidden="true"><use href="#i-rel"/></svg><div><b>Atendimento</b><span>Visitas com horário agendado pelo WhatsApp</span></div></li>
         </ul>
       </div>
-      <a class="mosaico" href="https://www.instagram.com/casachica.festas" target="_blank" rel="noopener" aria-label="Ver mais fotos da Casa Chica no Instagram @casachica.festas">
-        <div class="mos-grid" aria-hidden="true"><img src="/img/vista-aerea-600.webp" alt="" loading="lazy" width="300" height="300"><img src="/img/faz-de-conta.webp" alt="" loading="lazy" width="300" height="300"><img src="/img/playground-escorregador.webp" alt="" loading="lazy" width="300" height="300"><img src="/img/xadrez-gigante.webp" alt="" loading="lazy" width="300" height="300"><img src="/img/cama-elastica.webp" alt="" loading="lazy" width="300" height="300"><img src="/img/pebolim.webp" alt="" loading="lazy" width="300" height="300"><img src="/img/campinho.webp" alt="" loading="lazy" width="300" height="300"><img src="/img/playground-grande.webp" alt="" loading="lazy" width="300" height="300"><img src="/img/casinhas.webp" alt="" loading="lazy" width="300" height="300"></div>
-        <span class="mos-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg> Veja mais no Instagram <b>@casachica.festas</b></span>
-      </a>
+      <div class="fotos3" aria-label="Fotos da Casa Chica no Instagram">
+        <a href="https://www.instagram.com/casachica.festas" target="_blank" rel="noopener" data-rv style="--d:.1s" data-par="-.06"><img src="img/faz-de-conta.webp" alt="Cantinho do faz de conta" width="900" height="900" loading="lazy"></a>
+        <a href="https://www.instagram.com/casachica.festas" target="_blank" rel="noopener" data-rv style="--d:.2s" data-par=".05"><img src="img/playground-grande.webp" alt="Playground gigante" width="1000" height="1000" loading="lazy"></a>
+        <a href="https://www.instagram.com/casachica.festas" target="_blank" rel="noopener" data-rv style="--d:.3s" data-par="-.03"><img src="img/xadrez-gigante.webp" alt="Xadrez gigante" width="700" height="700" loading="lazy"></a>
+        <a class="ig-tag" href="https://www.instagram.com/casachica.festas" target="_blank" rel="noopener">@casachica.festas</a>
+      </div>
     </div>
   </section>
 </main>
@@ -963,105 +1037,238 @@
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a class="foot-logo" href="#topo" aria-label="Casa Chica Festas, voltar ao topo"><img src="/img/logo-multi-adesivo.webp" alt="Casa Chica Festas" width="900" height="225" loading="lazy"></a>
+      <a href="#topo" aria-label="Casa Chica Festas, voltar ao topo"><img src="img/logo-branco-h.webp" alt="Casa Chica Festas" width="900" height="207" loading="lazy"></a>
       <nav aria-label="Rodapé">
-        <a href="#festas">Festas</a>
-        <a href="#espaco">O espaço</a><a href="#buffet">Buffet</a><a href="#decoracao">Decorações</a>
-        <a href="#monte">Monte sua festa</a>
-        <a href="#duvidas">Dúvidas</a>
-        <a href="https://wa.me/5551993593304" target="_blank" rel="noopener">WhatsApp</a>
-        <a href="https://www.instagram.com/casachica.festas" target="_blank" rel="noopener">Instagram</a>
+        <a href="#festas">Festas</a><a href="#teasers">Vídeos</a><a href="#espaco">O espaço</a><a href="#buffet">Buffet</a><a href="#decoracao">Decorações</a><a href="#monte">Monte sua festa</a><a href="#duvidas">Dúvidas</a>
+        <a href="https://wa.me/5551993593304" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/casachica.festas" target="_blank" rel="noopener">Instagram</a>
       </nav>
     </div>
     <div class="foot-base">
       <span>© <span id="ano">2026</span> Casa Chica Festas · Casa de festas infantil em Novo Hamburgo/RS</span>
       <span>Av. Nações Unidas, 3066, Pátria Nova · (51) 99359-3304</span>
     </div>
+    <div class="foot-mega" aria-hidden="true">festa que dá gosto</div>
   </div>
 </footer>
 
-<a class="wpp" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20a%20minha%20festa%20na%20Casa%20Chica." target="_blank" rel="noopener" aria-label="Falar com a Casa Chica no WhatsApp">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.9-5.2c-.4-.7-.7-1.5-.7-2.2 0-.7.4-1.3.7-1.6.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.5.9 1.1 1.6 1.9 2.1.3.2.5.2.7 0l.6-.7c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.3.1.2.1.7-.1 1.1Z"/></svg>
-</a>
+<a class="wpp" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20a%20minha%20festa%20na%20Casa%20Chica." target="_blank" rel="noopener" aria-label="Falar com a Casa Chica no WhatsApp"><svg><use href="#i-wpp"/></svg></a>
 
 <script>
-  (function(){
-    var burger=document.getElementById('burger'), menu=document.getElementById('menu');
-    if(burger&&menu){
-      burger.addEventListener('click',function(){
-        var open=menu.classList.toggle('open');
-        burger.setAttribute('aria-expanded',open?'true':'false');
-        burger.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');
+(function(){
+  var d=document,de=d.documentElement,w=window;
+  var RM=w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var FINE=w.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var $=function(s,c){return (c||d).querySelector(s)},$$=function(s,c){return [].slice.call((c||d).querySelectorAll(s))};
+
+  /* ---------- intro ---------- */
+  var intro=$('.intro');
+  function startPage(){de.classList.add('ready');$$('.hero [data-rv], .hero .ln').forEach(function(e){e.classList.add('in')});}
+  if(intro&&!de.classList.contains('no-intro')){
+    try{sessionStorage.setItem('cc-intro','1')}catch(e){}
+    setTimeout(function(){intro.classList.add('out');setTimeout(startPage,250);setTimeout(function(){intro.remove()},1300)},1250);
+  }else{startPage()}
+
+  /* ---------- reveal ---------- */
+  var rvEls=$$('[data-rv],.ln,.img-rv');
+  if('IntersectionObserver' in w&&!RM){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    rvEls.forEach(function(e){if(!e.closest('.hero'))io.observe(e)});
+  }else{rvEls.forEach(function(e){e.classList.add('in')})}
+
+  /* ---------- contadores ---------- */
+  function count(el){
+    var to=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0),t0=null,dur=1600;
+    function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,4);el.textContent=(to*e).toFixed(dec).replace('.',',');if(p<1)requestAnimationFrame(f)}
+    requestAnimationFrame(f);
+  }
+  if(!RM&&'IntersectionObserver' in w){
+    var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){count(e.target);cio.unobserve(e.target)}})},{threshold:.6});
+    $$('[data-count]').forEach(function(e){cio.observe(e)});
+  }
+
+  /* ---------- nav, progresso, parallax, marquee, círculo do buffet, galeria ---------- */
+  var nav=$('#nav'),prog=$('.prog'),wpp=$('.wpp'),lastY=w.scrollY,vel=0;
+  var pars=$$('[data-par]'),marqs=$$('.marq-t'),buffet=$('#buffet');
+  var hs=$('#hs'),track=$('#hs-track'),bar=$('.hs-bar i'),pin=false;
+  marqs.forEach(function(m){m.innerHTML+=m.innerHTML;m._x=0});
+  function setupPin(){
+    pin=!RM&&w.innerWidth>=900&&track;
+    de.classList.toggle('pin',!!pin);
+    if(pin){var dist=track.scrollWidth-w.innerWidth;hs.style.height=(dist+w.innerHeight)+'px';hs._dist=dist}
+    else{hs.style.height='';track.style.transform=''}
+  }
+  function frame(){
+    var y=w.scrollY,h=w.innerHeight,dh=de.scrollHeight-h;
+    vel=vel*.85+(y-lastY)*.15;
+    if(prog)prog.style.transform='scaleX('+(dh>0?y/dh:0)+')';
+    if(nav){nav.classList.toggle('solid',y>40);nav.classList.toggle('hide',y>lastY&&y>500&&!d.body.classList.contains('menu-on'))}
+    if(wpp)wpp.classList.toggle('on',y>h*.7);
+    if(!RM){
+      pars.forEach(function(el){var r=el.getBoundingClientRect();if(r.bottom<-200||r.top>h+200)return;var c=(r.top+r.height/2-h/2);el.style.translate='0 '+(c*parseFloat(el.dataset.par)).toFixed(1)+'px'});
+      marqs.forEach(function(m){var dir=+(m.dataset.dir||1);m._x-=(.6+Math.min(Math.abs(vel)*.25,12))*dir;var half=m.scrollWidth/2;if(m._x<=-half)m._x+=half;if(m._x>0)m._x-=half;m.style.transform='translate3d('+m._x+'px,0,0)'});
+      if(buffet){var br=buffet.getBoundingClientRect();var p=Math.min(Math.max((h-br.top)/(h*.9),0),1);buffet.style.setProperty('--s',(Math.pow(p,1.6)).toFixed(3))}
+      if(pin){var hr=hs.getBoundingClientRect();var pp=Math.min(Math.max(-hr.top/hs._dist,0),1);track.style.transform='translate3d('+(-pp*hs._dist)+'px,0,0)';if(bar)bar.style.transform='scaleX('+pp+')'}
+    }
+    lastY=y;requestAnimationFrame(frame);
+  }
+  setupPin();w.addEventListener('resize',function(){clearTimeout(w._rt);w._rt=setTimeout(setupPin,150)});
+  w.addEventListener('load',setupPin);
+  requestAnimationFrame(frame);
+  if(!RM&&!pin&&track){track.addEventListener('scroll',function(){var m=track.scrollWidth-track.clientWidth;if(bar)bar.style.transform='scaleX('+(m>0?track.scrollLeft/m:0)+')'},{passive:true})}
+
+  /* ---------- menu link ativo ---------- */
+  var links=$$('#menu a[href^="#"]');
+  if('IntersectionObserver' in w&&links.length){
+    var lo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(l){l.classList.toggle('ativo',l.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});
+    links.forEach(function(l){var s=$(l.getAttribute('href'));if(s)lo.observe(s)});
+  }
+
+  /* ---------- menu celular ---------- */
+  var burger=$('#burger'),mm=$('#mmenu');
+  if(burger&&mm){
+    mm.hidden=false;mm.inert=true;
+    function setMenu(o){mm.classList.toggle('open',o);mm.inert=!o;d.body.classList.toggle('menu-on',o);d.body.style.overflow=o?'hidden':'';burger.setAttribute('aria-expanded',o?'true':'false');burger.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')}
+    burger.addEventListener('click',function(){setMenu(!mm.classList.contains('open'))});
+    $$('a',mm).forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
+    d.addEventListener('keydown',function(e){if(e.key==='Escape'&&mm.classList.contains('open')){setMenu(false);burger.focus()}});
+  }
+
+  /* ---------- botões magnéticos + cursor ---------- */
+  if(FINE&&!RM){
+    $$('.mag').forEach(function(b){
+      b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.28)+'px)'});
+      b.addEventListener('mouseleave',function(){b.style.transform=''});
+    });
+    var cur=$('.cur'),cx=0,cy=0,tx=0,ty=0;
+    d.addEventListener('mousemove',function(e){tx=e.clientX;ty=e.clientY});
+    (function mv(){cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;cur.style.transform='translate('+cx+'px,'+cy+'px)';requestAnimationFrame(mv)})();
+    $$('.tz .vframe, .decor-item, .hs-item').forEach(function(el){
+      var lbl=el.closest('.tz')?'Play':(el.classList.contains('decor-item')?'Ampliar':'Arraste');
+      if(lbl==='Arraste')lbl='Role';
+      el.addEventListener('mouseenter',function(){cur.textContent=lbl;cur.classList.add('on')});
+      el.addEventListener('mouseleave',function(){cur.classList.remove('on')});
+    });
+    /* imagem que segue o mouse na lista de festas */
+    var fi=$('.festa-img'),fim=fi&&$('img',fi),fx=0,fy=0,gx=0,gy=0;
+    if(fi){
+      $$('.festa').forEach(function(a){
+        a.addEventListener('mouseenter',function(){fim.src=a.dataset.img;fi.classList.add('on')});
+        a.addEventListener('mouseleave',function(){fi.classList.remove('on')});
       });
-      menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){
-        menu.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Abrir menu');
-      });});
+      d.addEventListener('mousemove',function(e){gx=e.clientX;gy=e.clientY});
+      (function mf(){fx+=(gx-fx)*.12;fy+=(gy-fy)*.12;fi.style.transform='translate('+(fx+30)+'px,'+(fy-160)+'px) rotate('+Math.max(Math.min((gx-fx)*.05,8),-8)+'deg)';requestAnimationFrame(mf)})();
     }
-    var links=menu?menu.querySelectorAll('a[href^="#"]'):[];
-    if('IntersectionObserver' in window&&links.length){
-      var obs=new IntersectionObserver(function(es){es.forEach(function(e){
-        if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('ativo',l.getAttribute('href')==='#'+e.target.id);});}
-      });},{rootMargin:'-45% 0px -50% 0px'});
-      links.forEach(function(l){var s=document.querySelector(l.getAttribute('href'));if(s)obs.observe(s);});
+    /* parallax do quadro do vídeo do hero com o mouse */
+    var hv=$('.hero-v');
+    if(hv){d.querySelector('.hero').addEventListener('mousemove',function(e){var x=e.clientX/w.innerWidth-.5,y=e.clientY/w.innerHeight-.5;hv.style.transform='perspective(1200px) rotateY('+(x*6)+'deg) rotateX('+(-y*6)+'deg)'})}
+  }
+
+  /* ---------- vídeos ---------- */
+  var VIDS=[
+    {src:'video/teaser-10s.mp4',poster:'video/teaser-10s.webp',t:'A casa de festas mais amada da região · 10 s'},
+    {src:'video/teaser-15s-espaco.mp4',poster:'video/teaser-15s-espaco.webp',t:'Tour pelo espaço · 15 s'},
+    {src:'video/teaser-10s-chica.mp4',poster:'video/teaser-10s-chica.webp',t:'Oi, eu sou a Chica! · 10 s'}
+  ];
+  var heroV=$('#heroV');
+  if(heroV){
+    if(RM){heroV.removeAttribute('autoplay');heroV.pause()}
+    var pb=$('.js-pause');
+    function upd(){var p=heroV.paused;pb.setAttribute('aria-label',p?'Reproduzir vídeo':'Pausar vídeo');pb.setAttribute('aria-pressed',p?'true':'false');$('use',pb).setAttribute('href',p?'#i-play':'#i-pause')}
+    pb.addEventListener('click',function(){heroV.paused?heroV.play():heroV.pause();upd()});
+    heroV.addEventListener('play',upd);heroV.addEventListener('pause',upd);upd();
+  }
+  var tzv=$$('.tz video');
+  if('IntersectionObserver' in w){
+    var vio=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
+      if(e.isIntersecting){if(!v.src&&v.dataset.src){v.src=v.dataset.src}if(!RM){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}}
+      else if(!v.paused)v.pause();
+    })},{threshold:.35});
+    tzv.forEach(function(v){vio.observe(v)});
+    if(heroV&&!RM){new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)heroV.pause();else if(heroV.dataset.user!=='1'){var p=heroV.play();if(p&&p.catch)p.catch(function(){})}})},{threshold:.2}).observe(heroV)}
+  }
+  if(heroV){$('.js-pause').addEventListener('click',function(){heroV.dataset.user=heroV.paused?'1':'0'})}
+  var dlg=$('#player'),pv=dlg&&$('video',dlg),cur_i=0;
+  function abrir(i){if(!dlg)return;cur_i=(i+VIDS.length)%VIDS.length;var V=VIDS[cur_i];pv.poster=V.poster;pv.src=V.src;$('.ptit',dlg).textContent=V.t;if(!dlg.open){if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}var p=pv.play();if(p&&p.catch)p.catch(function(){});if(heroV)heroV.pause()}
+  function fechar(){pv.pause();if(dlg.close)dlg.close();else dlg.removeAttribute('open')}
+  $$('.js-abrir').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();abrir(+b.dataset.i)})});
+  $$('.tz').forEach(function(f){f.addEventListener('click',function(){abrir(+f.dataset.i)})});
+  if(dlg){
+    $('.pfechar',dlg).addEventListener('click',fechar);
+    $('.pprev',dlg).addEventListener('click',function(){abrir(cur_i-1)});
+    $('.pnext',dlg).addEventListener('click',function(){abrir(cur_i+1)});
+    dlg.addEventListener('click',function(e){if(e.target===dlg||e.target.classList.contains('player-in'))fechar()});
+    dlg.addEventListener('close',function(){pv.pause()});
+    dlg.addEventListener('keydown',function(e){if(e.key==='ArrowRight')abrir(cur_i+1);if(e.key==='ArrowLeft')abrir(cur_i-1)});
+  }
+
+  /* ---------- FAQ com animação de altura ---------- */
+  $$('.faq details').forEach(function(dt){
+    var sm=$('summary',dt),bd=$('.resp',dt);
+    sm.addEventListener('click',function(e){
+      if(RM||!bd.animate)return;
+      e.preventDefault();
+      if(dt.open){var h=bd.offsetHeight;var a=bd.animate([{height:h+'px',opacity:1},{height:'0px',opacity:0}],{duration:420,easing:'cubic-bezier(.22,1,.36,1)'});a.onfinish=function(){dt.open=false}}
+      else{dt.open=true;var h2=bd.offsetHeight;bd.animate([{height:'0px',opacity:0},{height:h2+'px',opacity:1}],{duration:520,easing:'cubic-bezier(.22,1,.36,1)'})}
+    });
+  });
+
+  /* ---------- MONTE SUA FESTA ---------- */
+  var f=$('#montador');
+  if(f){
+    var g=function(id){return d.getElementById(id)};
+    var tipo=g('f-tipo'),conv=g('f-conv'),convOut=g('f-conv-out'),tema=g('f-tema'),lista=g('resumo-lista'),btn=g('enviar-wpp');
+    var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+    var fmtData=function(v){if(!v)return '';var p=v.split('-');return p[2]+'/'+p[1]+'/'+p[0]};
+    var marcados=function(n){return $$('input[name='+n+']:checked',f).map(function(i){return i.value})};
+    function atualizar(){
+      var aniv=tipo.value==='Aniversário infantil';
+      $$('.so-aniv',f).forEach(function(e){e.style.display=aniv?'':'none'});
+      convOut.textContent=conv.value;
+      var nome=g('f-nome').value.trim(),idade=g('f-idade').value,data=fmtData(g('f-data').value),
+          t=tema.value==='outro'?'outro (conto abaixo)':(tema.value||'quero sugestões'),
+          adic=marcados('adic'),nec=marcados('nec'),obs=g('f-obs').value.trim(),resp=g('f-resp').value.trim();
+      var linhas=[['Festa',tipo.value]];
+      if(aniv)linhas.push(['Aniversariante',(nome||'—')+(idade?' · '+idade:'')]);
+      linhas.push(['Data',data||'a definir'],['Convidados','~'+conv.value],['Tema',t],['Incluir',adic.join(', ')||'—'],['Necessidades',nec.join(', ')||'—']);
+      lista.innerHTML=linhas.map(function(l){return '<div><dt>'+esc(l[0])+'</dt><dd>'+esc(l[1])+'</dd></div>'}).join('');
+      var msg='Olá! Quero um orçamento na Casa Chica.'+(resp?'\nMeu nome: '+resp:'')+'\n\n'+linhas.map(function(l){return '• '+l[0]+': '+l[1]}).join('\n')+(obs?'\n\nObservações: '+obs:'');
+      btn.href='https://wa.me/5551993593304?text='+encodeURIComponent(msg);
+      $$('.tema').forEach(function(b){b.classList.toggle('escolhido',b.dataset.tema===tema.value)});
     }
-    // MONTE SUA FESTA
-    var f=document.getElementById('montador');
-    if(f){
-      var $=function(id){return document.getElementById(id)};
-      var tipo=$('f-tipo'),conv=$('f-conv'),convOut=$('f-conv-out'),tema=$('f-tema'),lista=$('resumo-lista'),btn=$('enviar-wpp');
-      var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
-      var fmtData=function(v){if(!v)return '';var p=v.split('-');return p[2]+'/'+p[1]+'/'+p[0]};
-      var marcados=function(n){return [].slice.call(f.querySelectorAll('input[name='+n+']:checked')).map(function(i){return i.value})};
-      function atualizar(){
-        var aniv=tipo.value==='Aniversário infantil';
-        f.querySelectorAll('.so-aniv').forEach(function(e){e.style.display=aniv?'':'none'});
-        convOut.textContent=conv.value;
-        var nome=$('f-nome').value.trim(),idade=$('f-idade').value,data=fmtData($('f-data').value),
-            t=tema.value==='outro'?'outro (conto abaixo)':(tema.value||'quero sugestões'),
-            adic=marcados('adic'),nec=marcados('nec'),obs=$('f-obs').value.trim(),resp=$('f-resp').value.trim();
-        var linhas=[['Festa',tipo.value]];
-        if(aniv)linhas.push(['Aniversariante',(nome||'—')+(idade?' · '+idade:'')]);
-        linhas.push(['Data',data||'a definir'],['Convidados','~'+conv.value],['Tema',t],['Incluir',adic.join(', ')||'—'],['Necessidades',nec.join(', ')||'—']);
-        lista.innerHTML=linhas.map(function(l){return '<div><dt>'+esc(l[0])+'</dt><dd>'+esc(l[1])+'</dd></div>'}).join('');
-        var msg='Olá! Quero um orçamento na Casa Chica.'+(resp?'\nMeu nome: '+resp:'')+'\n\n'+linhas.map(function(l){return '• '+l[0]+': '+l[1]}).join('\n')+(obs?'\n\nObservações: '+obs:'');
-        btn.href='https://wa.me/5551993593304?text='+encodeURIComponent(msg);
-        document.querySelectorAll('.tema').forEach(function(b){b.classList.toggle('escolhido',b.dataset.tema===tema.value)});
-      }
-      f.addEventListener('input',atualizar);f.addEventListener('change',atualizar);
-      document.querySelectorAll('.tema').forEach(function(b){b.addEventListener('click',function(){
-        tema.value=b.dataset.tema;atualizar();
-        document.getElementById('monte').scrollIntoView({behavior:'smooth'});
-      });});
-      atualizar();
-    }
-    
-    (function(){
-      var lb=document.getElementById('lb');if(!lb)return;var im=lb.querySelector('img'),tx=lb.querySelector('p');
-      function fecha(){lb.classList.remove('on');document.body.style.overflow=''}
-      document.querySelectorAll('.decor-item').forEach(function(f){f.addEventListener('click',function(e){
-        if(e.target.closest('.quero'))return;im.src=f.dataset.full;im.alt=f.querySelector('img').alt;tx.textContent=f.querySelector('b').textContent;lb.classList.add('on');document.body.style.overflow='hidden';lb.querySelector('button').focus()})});
-      lb.addEventListener('click',function(e){if(e.target===lb||e.target.tagName==='BUTTON')fecha()});
-      document.addEventListener('keydown',function(e){if(e.key==='Escape')fecha()});
-      document.querySelectorAll('.quero').forEach(function(b){b.addEventListener('click',function(){
-        var t=document.getElementById('f-tema');if(t){var ok=[].some.call(t.options,function(o){return o.value===b.dataset.tema});t.value=ok?b.dataset.tema:'outro';
-        var obs=document.getElementById('f-obs');if(!ok&&obs&&!obs.value)obs.value='Gostei da decoração '+b.dataset.tema+' que vi no site.';t.dispatchEvent(new Event('change'))}
-        document.getElementById('monte').scrollIntoView({behavior:'smooth'})})});
-    })();
-    var ano=document.getElementById('ano'); if(ano){ano.textContent=new Date().getFullYear();}
+    f.addEventListener('input',atualizar);f.addEventListener('change',atualizar);
+    $$('.tema').forEach(function(b){b.addEventListener('click',function(){tema.value=b.dataset.tema;atualizar();g('monte').scrollIntoView({behavior:RM?'auto':'smooth'})})});
+    atualizar();
+  }
+
+  /* ---------- lightbox das decorações ---------- */
+  (function(){
+    var lb=$('#lb');if(!lb)return;var im=$('img',lb),tx=$('p',lb);
+    function fecha(){lb.classList.remove('on');d.body.style.overflow=''}
+    $$('.decor-item').forEach(function(fg){fg.addEventListener('click',function(e){
+      if(e.target.closest('.quero'))return;im.src=fg.dataset.full;im.alt=$('img',fg).alt;tx.textContent=$('b',fg).textContent;lb.classList.add('on');d.body.style.overflow='hidden';$('button',lb).focus()})});
+    lb.addEventListener('click',function(e){if(e.target===lb||e.target.tagName==='BUTTON')fecha()});
+    d.addEventListener('keydown',function(e){if(e.key==='Escape')fecha()});
+    $$('.quero').forEach(function(b){b.addEventListener('click',function(){
+      var t=d.getElementById('f-tema');if(t){var ok=[].some.call(t.options,function(o){return o.value===b.dataset.tema});t.value=ok?b.dataset.tema:'outro';
+      var obs=d.getElementById('f-obs');if(!ok&&obs&&!obs.value)obs.value='Gostei da decoração '+b.dataset.tema+' que vi no site.';t.dispatchEvent(new Event('change'))}
+      d.getElementById('monte').scrollIntoView({behavior:RM?'auto':'smooth'})})});
   })();
-    /* Ligar: no celular abre o discador; no computador mostra e copia o numero */
-    (function(){
-      var podeDiscar=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||!window.matchMedia('(hover:hover) and (pointer:fine)').matches;
-      if(podeDiscar)return;
-      var aviso=document.getElementById('ligar-aviso');
-      document.querySelectorAll('.js-ligar').forEach(function(a){a.addEventListener('click',function(e){
-        e.preventDefault();
-        var num='(51) 99359-3304';
-        var msg='Ligue para '+num+' pelo seu celular. ';
-        if(navigator.clipboard){navigator.clipboard.writeText(num).then(function(){aviso.textContent=msg+'O número foi copiado.'}).catch(function(){})}
-        if(aviso){aviso.textContent=msg;aviso.hidden=false}
-      })});
-    })();
+
+  var ano=d.getElementById('ano');if(ano)ano.textContent=new Date().getFullYear();
+
+  /* ---------- Ligar: no celular abre o discador; no computador mostra e copia o número ---------- */
+  (function(){
+    var podeDiscar=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||!w.matchMedia('(hover:hover) and (pointer:fine)').matches;
+    if(podeDiscar)return;
+    var aviso=d.getElementById('ligar-aviso');
+    $$('.js-ligar').forEach(function(a){a.addEventListener('click',function(e){
+      e.preventDefault();
+      var num='(51) 99359-3304',msg='Ligue para '+num+' pelo seu celular. ';
+      if(navigator.clipboard){navigator.clipboard.writeText(num).then(function(){aviso.textContent=msg+'O número foi copiado.'}).catch(function(){})}
+      if(aviso){aviso.textContent=msg;aviso.hidden=false}
+    })});
+  })();
+})();
 </script>
 </body>
 </html>
