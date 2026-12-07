@@ -44,6 +44,12 @@
   ],
   "telephone": "+55-51-99359-3304",
   "maximumAttendeeCapacity": 100,
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Festa infantil", "url": "https://casachicafestas.com.br/festa-infantil-novo-hamburgo/"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Buffet infantil", "url": "https://casachicafestas.com.br/buffet-infantil-novo-hamburgo/"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Chá de bebê e chá revelação", "url": "https://casachicafestas.com.br/cha-de-bebe-e-cha-revelacao-novo-hamburgo/"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Salão para eventos", "url": "https://casachicafestas.com.br/salao-de-festas-novo-hamburgo/"}}
+  ],
   "amenityFeature": [
     {"@type": "LocationFeatureSpecification", "name": "Buffet próprio", "value": true},
     {"@type": "LocationFeatureSpecification", "name": "Recreacionistas", "value": true},
@@ -58,9 +64,9 @@
     "addressCountry": "BR"
   },
   "geo": { "@type": "GeoCoordinates", "latitude": -29.6951042, "longitude": -51.1334273 },
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=Casa%20Chica%20Festas%20Novo%20Hamburgo",
+  "hasMap": "https://www.google.com/maps?cid=8974213503137258096",
   "areaServed": ["Novo Hamburgo", "São Leopoldo", "Campo Bom", "Estância Velha", "Sapiranga", "Dois Irmãos", "Vale do Sinos"],
-  "sameAs": ["https://www.instagram.com/casachica.festas"],
+  "sameAs": ["https://www.instagram.com/casachica.festas", "https://www.google.com/maps?cid=8974213503137258096"],
   "contactPoint": {
     "@type": "ContactPoint",
     "telephone": "+55-51-99359-3304",
@@ -292,6 +298,11 @@
   .foot nav{display:flex;gap:1.2rem;flex-wrap:wrap}
   .foot a{color:#E9DCFA;text-decoration:none;font-weight:600}
   .foot a:hover{color:var(--amarelo)}
+  .sec-link{margin-top:.8rem;font-weight:700;font-size:.98rem}
+  .sec-link a{color:var(--roxo);text-underline-offset:3px}
+  .foot-serv{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin-top:1.2rem}
+  .foot-serv a{color:#E9DCFA;text-decoration:none;font-weight:600;font-size:.88rem}
+  .foot-serv a:hover{color:var(--amarelo)}
   .foot-base{margin-top:1.4rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#A994C8}
 
   .wpp{position:fixed;right:18px;bottom:18px;z-index:80;width:60px;height:60px;border-radius:50%;background:var(--verde);display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(0,0,0,.45);transition:transform .2s}
@@ -553,6 +564,7 @@
         <span class="eyebrow">Para cada momento</span>
         <h2>Que tipo de festa você quer fazer?</h2>
         <p>Toque na sua ocasião para pedir um orçamento pelo WhatsApp, já com o tipo de evento escrito.</p>
+        <p class="sec-link">Saiba mais: <a href="/festa-infantil-novo-hamburgo/">festa infantil</a> · <a href="/cha-de-bebe-e-cha-revelacao-novo-hamburgo/">chá de bebê e chá revelação</a> · <a href="/salao-de-festas-novo-hamburgo/">salão para eventos</a></p>
       </div>
       <div class="cards">
         <a class="card" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20para%20um%20anivers%C3%A1rio%20infantil%20na%20Casa%20Chica." target="_blank" rel="noopener">
@@ -699,6 +711,7 @@
           <a class="btn btn-laranja" href="https://wa.me/5551993593304?text=Ol%C3%A1!%20Gostaria%20de%20receber%20o%20card%C3%A1pio%20do%20buffet%20da%20Casa%20Chica." target="_blank" rel="noopener"><span class="gi" aria-hidden="true"></span>Pedir o cardápio</a>
           <a class="btn btn-roxo" href="#monte"><span class="gi" aria-hidden="true"></span>Montar minha festa</a>
         </div>
+        <p class="sec-link"><a href="/buffet-infantil-novo-hamburgo/">Saiba mais sobre o buffet infantil da Casa Chica →</a></p>
       </div>
     </div>
   </section>
@@ -973,6 +986,7 @@
         <a href="https://www.instagram.com/casachica.festas" target="_blank" rel="noopener">Instagram</a>
       </nav>
     </div>
+    <nav class="foot-serv" aria-label="Serviços"><a href="/festa-infantil-novo-hamburgo/">Festa infantil</a><a href="/buffet-infantil-novo-hamburgo/">Buffet infantil</a><a href="/cha-de-bebe-e-cha-revelacao-novo-hamburgo/">Chá de bebê e chá revelação</a><a href="/salao-de-festas-novo-hamburgo/">Salão para eventos</a></nav>
     <div class="foot-base">
       <span>© <span id="ano">2026</span> Casa Chica Festas · Casa de festas infantil em Novo Hamburgo/RS</span>
       <span>Av. Nações Unidas, 3066, Pátria Nova · (51) 99359-3304</span>
